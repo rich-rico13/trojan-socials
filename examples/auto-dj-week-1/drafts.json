@@ -1,0 +1,1609 @@
+{
+  "instagram": {
+    "before_after": {
+      "ok": true,
+      "platform": "instagram",
+      "format": "Trial Reel",
+      "product": "Auto DJ by Rich Rico",
+      "goal": "reach",
+      "hook_used": "Raw demo in. Club flip out — stems, build-up, and drop.",
+      "video_angle": "before_after",
+      "angle_name": "Before/After Proof",
+      "target_emotion": "Proof + disbelief",
+      "first_2s_hook": {
+        "visual": "First frame is motion, not a logo. The payoff visual lands at 0.0s and the bold overlay text matches the spoken line word for word.",
+        "overlay": "Raw demo in. Club flip out — stems, build-up, and drop.",
+        "spoken": "Raw demo in. Club flip out — stems, build-up, and drop."
+      },
+      "retention_loop": [
+        {
+          "t": "0-2s",
+          "beat": "Payoff frame, hook overlay, spoken hook. No logo intro."
+        },
+        {
+          "t": "2-5s",
+          "beat": "Proof or the 'old way' in fast cuts. Every cut adds new information."
+        },
+        {
+          "t": "5-9s",
+          "beat": "Product in action with keyword captions. Keep the payoff visible."
+        },
+        {
+          "t": "9-12s",
+          "beat": "Result, short CTA overlay, then loop back to the first payoff frame."
+        }
+      ],
+      "cta": "3 free watermarked flips a day. Open-source repo link in bio.",
+      "keywords": [
+        "club flips",
+        "stem separation",
+        "AI remix",
+        "EDM"
+      ],
+      "hashtags": [
+        "#AutoDJ",
+        "#EDMProducer",
+        "#Remix",
+        "#MusicProducer",
+        "#OpenSource"
+      ],
+      "hashtags_dropped": [],
+      "trial": {
+        "trial_requested": true,
+        "requested_graduation": "MANUAL",
+        "use_trial": true,
+        "trial_params": {
+          "graduation_strategy": "MANUAL"
+        },
+        "fallback_to_regular_reel": false,
+        "reason": "Followers count was not supplied. The publisher checks it before creating the container and falls back to a regular Reel below 1000 followers.",
+        "followers_count": null,
+        "min_followers_required": 1000,
+        "unknown_followers": true
+      },
+      "draft": {
+        "format": "Trial Reel",
+        "caption": "Raw demo in. Club flip out — stems, build-up, and drop.\n\nA practical breakdown of club flips and stem separation for a bedroom producer, using Auto DJ by Rich Rico as the example.\n\n3 free watermarked flips a day. Open-source repo link in bio.\n\n#AutoDJ #EDMProducer #Remix #MusicProducer #OpenSource",
+        "caption_length": 298,
+        "hashtags": [
+          "#AutoDJ",
+          "#EDMProducer",
+          "#Remix",
+          "#MusicProducer",
+          "#OpenSource"
+        ],
+        "hashtag_count": 5,
+        "keywords_in_caption": [
+          "club flips",
+          "stem separation",
+          "EDM"
+        ],
+        "on_screen_text": [
+          "Raw demo in. Club flip out — stems, build-up, and drop.",
+          "3 free watermarked flips a day. Open-source repo link in bio."
+        ],
+        "trial": {
+          "trial_requested": true,
+          "requested_graduation": "MANUAL",
+          "use_trial": true,
+          "trial_params": {
+            "graduation_strategy": "MANUAL"
+          },
+          "fallback_to_regular_reel": false,
+          "reason": "Followers count was not supplied. The publisher checks it before creating the container and falls back to a regular Reel below 1000 followers.",
+          "followers_count": null,
+          "min_followers_required": 1000,
+          "unknown_followers": true
+        },
+        "publishing": {
+          "media_type": "REELS",
+          "video_url_required": true,
+          "trial_params": {
+            "graduation_strategy": "MANUAL"
+          },
+          "trial_params_field": "trial_params",
+          "endpoint_flow": "POST /{IG_USER_ID}/media -> poll status -> POST /{IG_USER_ID}/media_publish"
+        }
+      },
+      "queue_fields": {
+        "title": "",
+        "caption": "Raw demo in. Club flip out — stems, build-up, and drop.\n\nA practical breakdown of club flips and stem separation for a bedroom producer, using Auto DJ by Rich Rico as the example.\n\n3 free watermarked flips a day. Open-source repo link in bio.\n\n#AutoDJ #EDMProducer #Remix #MusicProducer #OpenSource",
+        "hashtags": [
+          "#AutoDJ",
+          "#EDMProducer",
+          "#Remix",
+          "#MusicProducer",
+          "#OpenSource"
+        ],
+        "cta": "3 free watermarked flips a day. Open-source repo link in bio.",
+        "keywords": [
+          "club flips",
+          "stem separation",
+          "AI remix",
+          "EDM"
+        ],
+        "trial_graduation": "MANUAL",
+        "trial_fallback": true,
+        "thread": [],
+        "metadata": {
+          "first_2s_hook": {
+            "visual": "First frame is motion, not a logo. The payoff visual lands at 0.0s and the bold overlay text matches the spoken line word for word.",
+            "overlay": "Raw demo in. Club flip out — stems, build-up, and drop.",
+            "spoken": "Raw demo in. Club flip out — stems, build-up, and drop."
+          },
+          "trial_mode_at_draft": "trial",
+          "followers_count_at_draft": null
+        }
+      },
+      "compliance": {
+        "hashtag_limit": 5,
+        "hashtags_used": 5,
+        "hashtags_dropped": [],
+        "notes": [
+          "Hashtag guard: 5 of max 5 used.",
+          "Keywords appear naturally in the caption body; hashtags are only topic labels.",
+          "Followers count was not supplied. The publisher checks it before creating the container and falls back to a regular Reel below 1000 followers.",
+          "Send trial_params={'graduation_strategy': 'MANUAL'} on the REELS container."
+        ]
+      },
+      "platform_rules": {
+        "format": "Instagram Reel / Trial Reel",
+        "aspect_ratio": "9:16 (1080x1920)",
+        "caption_max_chars": 2200,
+        "max_hashtags": 5,
+        "hashtag_strategy": "Use at most 5 laser-targeted hashtags. Put the searchable keyword naturally in the caption and on-screen text. Hashtags are topic labels, not a reach lever.",
+        "trial_reels": {
+          "media_type": "REELS",
+          "trial_params_field": "trial_params",
+          "graduation_strategies": [
+            "MANUAL",
+            "SS_PERFORMANCE"
+          ],
+          "default_graduation": "MANUAL",
+          "min_followers": 1000,
+          "fallback": "Publish as a regular Reel when followers are below the floor.",
+          "note": "The publisher reads followers_count first. Below IG_TRIAL_MIN_FOLLOWERS (default 1000) it drops trial_params and publishes a regular Reel. If Meta refuses a trial container, the publisher retries once as a regular Reel when IG_TRIAL_FALLBACK_ON_ERROR=true."
+        },
+        "enforcement": [
+          "Max 5 hashtags; extra tags are dropped.",
+          "Natural keywords in the first caption line.",
+          "Trial Reels need media_type=REELS and a valid trial_params.graduation_strategy.",
+          "Below 1,000 followers (configurable floor) = regular Reel, never trial_params."
+        ]
+      }
+    },
+    "contrarian": {
+      "ok": true,
+      "platform": "instagram",
+      "format": "Trial Reel",
+      "product": "Auto DJ by Rich Rico",
+      "goal": "reach",
+      "hook_used": "Stop chopping stems. Drop any track in. Get a club flip.",
+      "video_angle": "contrarian",
+      "angle_name": "Contrarian Teardown",
+      "target_emotion": "Controversy + curiosity",
+      "first_2s_hook": {
+        "visual": "First frame is motion, not a logo. The payoff visual lands at 0.0s and the bold overlay text matches the spoken line word for word.",
+        "overlay": "Stop chopping stems. Drop any track in. Get a club flip.",
+        "spoken": "Stop chopping stems. Drop any track in. Get a club flip."
+      },
+      "retention_loop": [
+        {
+          "t": "0-2s",
+          "beat": "Payoff frame, hook overlay, spoken hook. No logo intro."
+        },
+        {
+          "t": "2-5s",
+          "beat": "Proof or the 'old way' in fast cuts. Every cut adds new information."
+        },
+        {
+          "t": "5-9s",
+          "beat": "Product in action with keyword captions. Keep the payoff visible."
+        },
+        {
+          "t": "9-12s",
+          "beat": "Result, short CTA overlay, then loop back to the first payoff frame."
+        }
+      ],
+      "cta": "3 free watermarked flips a day. Open-source repo link in bio.",
+      "keywords": [
+        "club flips",
+        "stem separation",
+        "AI remix",
+        "EDM"
+      ],
+      "hashtags": [
+        "#AutoDJ",
+        "#EDMProducer",
+        "#Remix",
+        "#MusicProducer",
+        "#OpenSource"
+      ],
+      "hashtags_dropped": [],
+      "trial": {
+        "trial_requested": true,
+        "requested_graduation": "MANUAL",
+        "use_trial": true,
+        "trial_params": {
+          "graduation_strategy": "MANUAL"
+        },
+        "fallback_to_regular_reel": false,
+        "reason": "Followers count was not supplied. The publisher checks it before creating the container and falls back to a regular Reel below 1000 followers.",
+        "followers_count": null,
+        "min_followers_required": 1000,
+        "unknown_followers": true
+      },
+      "draft": {
+        "format": "Trial Reel",
+        "caption": "Stop chopping stems. Drop any track in. Get a club flip.\n\nA practical breakdown of club flips and stem separation for a bedroom producer, using Auto DJ by Rich Rico as the example.\n\n3 free watermarked flips a day. Open-source repo link in bio.\n\n#AutoDJ #EDMProducer #Remix #MusicProducer #OpenSource",
+        "caption_length": 299,
+        "hashtags": [
+          "#AutoDJ",
+          "#EDMProducer",
+          "#Remix",
+          "#MusicProducer",
+          "#OpenSource"
+        ],
+        "hashtag_count": 5,
+        "keywords_in_caption": [
+          "club flips",
+          "stem separation",
+          "EDM"
+        ],
+        "on_screen_text": [
+          "Stop chopping stems. Drop any track in. Get a club flip.",
+          "3 free watermarked flips a day. Open-source repo link in bio."
+        ],
+        "trial": {
+          "trial_requested": true,
+          "requested_graduation": "MANUAL",
+          "use_trial": true,
+          "trial_params": {
+            "graduation_strategy": "MANUAL"
+          },
+          "fallback_to_regular_reel": false,
+          "reason": "Followers count was not supplied. The publisher checks it before creating the container and falls back to a regular Reel below 1000 followers.",
+          "followers_count": null,
+          "min_followers_required": 1000,
+          "unknown_followers": true
+        },
+        "publishing": {
+          "media_type": "REELS",
+          "video_url_required": true,
+          "trial_params": {
+            "graduation_strategy": "MANUAL"
+          },
+          "trial_params_field": "trial_params",
+          "endpoint_flow": "POST /{IG_USER_ID}/media -> poll status -> POST /{IG_USER_ID}/media_publish"
+        }
+      },
+      "queue_fields": {
+        "title": "",
+        "caption": "Stop chopping stems. Drop any track in. Get a club flip.\n\nA practical breakdown of club flips and stem separation for a bedroom producer, using Auto DJ by Rich Rico as the example.\n\n3 free watermarked flips a day. Open-source repo link in bio.\n\n#AutoDJ #EDMProducer #Remix #MusicProducer #OpenSource",
+        "hashtags": [
+          "#AutoDJ",
+          "#EDMProducer",
+          "#Remix",
+          "#MusicProducer",
+          "#OpenSource"
+        ],
+        "cta": "3 free watermarked flips a day. Open-source repo link in bio.",
+        "keywords": [
+          "club flips",
+          "stem separation",
+          "AI remix",
+          "EDM"
+        ],
+        "trial_graduation": "MANUAL",
+        "trial_fallback": true,
+        "thread": [],
+        "metadata": {
+          "first_2s_hook": {
+            "visual": "First frame is motion, not a logo. The payoff visual lands at 0.0s and the bold overlay text matches the spoken line word for word.",
+            "overlay": "Stop chopping stems. Drop any track in. Get a club flip.",
+            "spoken": "Stop chopping stems. Drop any track in. Get a club flip."
+          },
+          "trial_mode_at_draft": "trial",
+          "followers_count_at_draft": null
+        }
+      },
+      "compliance": {
+        "hashtag_limit": 5,
+        "hashtags_used": 5,
+        "hashtags_dropped": [],
+        "notes": [
+          "Hashtag guard: 5 of max 5 used.",
+          "Keywords appear naturally in the caption body; hashtags are only topic labels.",
+          "Followers count was not supplied. The publisher checks it before creating the container and falls back to a regular Reel below 1000 followers.",
+          "Send trial_params={'graduation_strategy': 'MANUAL'} on the REELS container."
+        ]
+      },
+      "platform_rules": {
+        "format": "Instagram Reel / Trial Reel",
+        "aspect_ratio": "9:16 (1080x1920)",
+        "caption_max_chars": 2200,
+        "max_hashtags": 5,
+        "hashtag_strategy": "Use at most 5 laser-targeted hashtags. Put the searchable keyword naturally in the caption and on-screen text. Hashtags are topic labels, not a reach lever.",
+        "trial_reels": {
+          "media_type": "REELS",
+          "trial_params_field": "trial_params",
+          "graduation_strategies": [
+            "MANUAL",
+            "SS_PERFORMANCE"
+          ],
+          "default_graduation": "MANUAL",
+          "min_followers": 1000,
+          "fallback": "Publish as a regular Reel when followers are below the floor.",
+          "note": "The publisher reads followers_count first. Below IG_TRIAL_MIN_FOLLOWERS (default 1000) it drops trial_params and publishes a regular Reel. If Meta refuses a trial container, the publisher retries once as a regular Reel when IG_TRIAL_FALLBACK_ON_ERROR=true."
+        },
+        "enforcement": [
+          "Max 5 hashtags; extra tags are dropped.",
+          "Natural keywords in the first caption line.",
+          "Trial Reels need media_type=REELS and a valid trial_params.graduation_strategy.",
+          "Below 1,000 followers (configurable floor) = regular Reel, never trial_params."
+        ]
+      }
+    },
+    "pov": {
+      "ok": true,
+      "platform": "instagram",
+      "format": "Trial Reel",
+      "product": "Auto DJ by Rich Rico",
+      "goal": "reach",
+      "hook_used": "POV: your unfinished demo just came back a club flip.",
+      "video_angle": "pov",
+      "angle_name": "POV Relatable Pain",
+      "target_emotion": "Relatability + relief",
+      "first_2s_hook": {
+        "visual": "First frame is motion, not a logo. The payoff visual lands at 0.0s and the bold overlay text matches the spoken line word for word.",
+        "overlay": "POV: your unfinished demo just came back a club flip.",
+        "spoken": "POV: your unfinished demo just came back a club flip."
+      },
+      "retention_loop": [
+        {
+          "t": "0-2s",
+          "beat": "Payoff frame, hook overlay, spoken hook. No logo intro."
+        },
+        {
+          "t": "2-5s",
+          "beat": "Proof or the 'old way' in fast cuts. Every cut adds new information."
+        },
+        {
+          "t": "5-9s",
+          "beat": "Product in action with keyword captions. Keep the payoff visible."
+        },
+        {
+          "t": "9-12s",
+          "beat": "Result, short CTA overlay, then loop back to the first payoff frame."
+        }
+      ],
+      "cta": "3 free watermarked flips a day. Open-source repo link in bio.",
+      "keywords": [
+        "club flips",
+        "stem separation",
+        "AI remix",
+        "EDM"
+      ],
+      "hashtags": [
+        "#AutoDJ",
+        "#EDMProducer",
+        "#Remix",
+        "#MusicProducer",
+        "#OpenSource"
+      ],
+      "hashtags_dropped": [],
+      "trial": {
+        "trial_requested": true,
+        "requested_graduation": "MANUAL",
+        "use_trial": true,
+        "trial_params": {
+          "graduation_strategy": "MANUAL"
+        },
+        "fallback_to_regular_reel": false,
+        "reason": "Followers count was not supplied. The publisher checks it before creating the container and falls back to a regular Reel below 1000 followers.",
+        "followers_count": null,
+        "min_followers_required": 1000,
+        "unknown_followers": true
+      },
+      "draft": {
+        "format": "Trial Reel",
+        "caption": "POV: your unfinished demo just came back a club flip.\n\nA practical breakdown of club flips and stem separation for a bedroom producer, using Auto DJ by Rich Rico as the example.\n\n3 free watermarked flips a day. Open-source repo link in bio.\n\n#AutoDJ #EDMProducer #Remix #MusicProducer #OpenSource",
+        "caption_length": 296,
+        "hashtags": [
+          "#AutoDJ",
+          "#EDMProducer",
+          "#Remix",
+          "#MusicProducer",
+          "#OpenSource"
+        ],
+        "hashtag_count": 5,
+        "keywords_in_caption": [
+          "club flips",
+          "stem separation",
+          "EDM"
+        ],
+        "on_screen_text": [
+          "POV: your unfinished demo just came back a club flip.",
+          "3 free watermarked flips a day. Open-source repo link in bio."
+        ],
+        "trial": {
+          "trial_requested": true,
+          "requested_graduation": "MANUAL",
+          "use_trial": true,
+          "trial_params": {
+            "graduation_strategy": "MANUAL"
+          },
+          "fallback_to_regular_reel": false,
+          "reason": "Followers count was not supplied. The publisher checks it before creating the container and falls back to a regular Reel below 1000 followers.",
+          "followers_count": null,
+          "min_followers_required": 1000,
+          "unknown_followers": true
+        },
+        "publishing": {
+          "media_type": "REELS",
+          "video_url_required": true,
+          "trial_params": {
+            "graduation_strategy": "MANUAL"
+          },
+          "trial_params_field": "trial_params",
+          "endpoint_flow": "POST /{IG_USER_ID}/media -> poll status -> POST /{IG_USER_ID}/media_publish"
+        }
+      },
+      "queue_fields": {
+        "title": "",
+        "caption": "POV: your unfinished demo just came back a club flip.\n\nA practical breakdown of club flips and stem separation for a bedroom producer, using Auto DJ by Rich Rico as the example.\n\n3 free watermarked flips a day. Open-source repo link in bio.\n\n#AutoDJ #EDMProducer #Remix #MusicProducer #OpenSource",
+        "hashtags": [
+          "#AutoDJ",
+          "#EDMProducer",
+          "#Remix",
+          "#MusicProducer",
+          "#OpenSource"
+        ],
+        "cta": "3 free watermarked flips a day. Open-source repo link in bio.",
+        "keywords": [
+          "club flips",
+          "stem separation",
+          "AI remix",
+          "EDM"
+        ],
+        "trial_graduation": "MANUAL",
+        "trial_fallback": true,
+        "thread": [],
+        "metadata": {
+          "first_2s_hook": {
+            "visual": "First frame is motion, not a logo. The payoff visual lands at 0.0s and the bold overlay text matches the spoken line word for word.",
+            "overlay": "POV: your unfinished demo just came back a club flip.",
+            "spoken": "POV: your unfinished demo just came back a club flip."
+          },
+          "trial_mode_at_draft": "trial",
+          "followers_count_at_draft": null
+        }
+      },
+      "compliance": {
+        "hashtag_limit": 5,
+        "hashtags_used": 5,
+        "hashtags_dropped": [],
+        "notes": [
+          "Hashtag guard: 5 of max 5 used.",
+          "Keywords appear naturally in the caption body; hashtags are only topic labels.",
+          "Followers count was not supplied. The publisher checks it before creating the container and falls back to a regular Reel below 1000 followers.",
+          "Send trial_params={'graduation_strategy': 'MANUAL'} on the REELS container."
+        ]
+      },
+      "platform_rules": {
+        "format": "Instagram Reel / Trial Reel",
+        "aspect_ratio": "9:16 (1080x1920)",
+        "caption_max_chars": 2200,
+        "max_hashtags": 5,
+        "hashtag_strategy": "Use at most 5 laser-targeted hashtags. Put the searchable keyword naturally in the caption and on-screen text. Hashtags are topic labels, not a reach lever.",
+        "trial_reels": {
+          "media_type": "REELS",
+          "trial_params_field": "trial_params",
+          "graduation_strategies": [
+            "MANUAL",
+            "SS_PERFORMANCE"
+          ],
+          "default_graduation": "MANUAL",
+          "min_followers": 1000,
+          "fallback": "Publish as a regular Reel when followers are below the floor.",
+          "note": "The publisher reads followers_count first. Below IG_TRIAL_MIN_FOLLOWERS (default 1000) it drops trial_params and publishes a regular Reel. If Meta refuses a trial container, the publisher retries once as a regular Reel when IG_TRIAL_FALLBACK_ON_ERROR=true."
+        },
+        "enforcement": [
+          "Max 5 hashtags; extra tags are dropped.",
+          "Natural keywords in the first caption line.",
+          "Trial Reels need media_type=REELS and a valid trial_params.graduation_strategy.",
+          "Below 1,000 followers (configurable floor) = regular Reel, never trial_params."
+        ]
+      }
+    }
+  },
+  "tiktok": {
+    "before_after": {
+      "ok": true,
+      "platform": "tiktok",
+      "format": "TikTok video",
+      "product": "Auto DJ by Rich Rico",
+      "goal": "reach",
+      "hook_used": "Raw demo in. Club flip out — stems, build-up, and drop.",
+      "video_angle": "before_after",
+      "angle_name": "Before/After Proof",
+      "target_emotion": "Proof + disbelief",
+      "first_2s_hook": {
+        "visual": "Native 9:16. Hard cut at 0.0s with large on-screen hook text in the upper-middle safe zone; the voice starts on the same beat.",
+        "overlay": "Raw demo in. Club flip out — stems, build-up, and drop.",
+        "spoken": "Raw demo in. Club flip out — stems, build-up, and drop."
+      },
+      "retention_loop": [
+        {
+          "t": "0-2s",
+          "beat": "Native vertical hook text plus spoken hook. Motion starts at frame zero."
+        },
+        {
+          "t": "2-5s",
+          "beat": "Escalate: show the problem or the proof, then hard cut."
+        },
+        {
+          "t": "5-9s",
+          "beat": "Show the product doing the job. Punch-in zooms, captions on every beat."
+        },
+        {
+          "t": "9-12s",
+          "beat": "Payoff, loop frame that matches frame one, one specific comment question."
+        }
+      ],
+      "cta": "3 free watermarked flips a day. Repo link in bio.",
+      "keywords": [
+        "club flips",
+        "stem separation",
+        "AI remix",
+        "EDM"
+      ],
+      "hashtags": [
+        "#AutoDJ",
+        "#EDM",
+        "#MusicProducer",
+        "#Remix",
+        "#BedroomProducer"
+      ],
+      "hashtags_dropped": [],
+      "trial": null,
+      "draft": {
+        "format": "TikTok video",
+        "caption": "A practical breakdown of club flips and stem separation for a bedroom producer, using Auto DJ by Rich Rico as the example. 3 free watermarked flips a day. Repo link in bio.\n\n#AutoDJ #EDM #MusicProducer #Remix #BedroomProducer",
+        "caption_length": 225,
+        "hashtags": [
+          "#AutoDJ",
+          "#EDM",
+          "#MusicProducer",
+          "#Remix",
+          "#BedroomProducer"
+        ],
+        "hashtag_count": 5,
+        "on_screen_text": [
+          "Raw demo in. Club flip out — stems, build-up, and drop.",
+          "3 free watermarked flips a day. Repo link in bio."
+        ],
+        "ending": {
+          "type": "loop + comment prompt",
+          "loop": "Make the last frame match the first frame so the replay feels intentional.",
+          "comment_prompt": "Which part would save you the most time first: the setup, the run, or the result?"
+        },
+        "aspect_ratio": "9:16"
+      },
+      "queue_fields": {
+        "title": "Raw demo in. Club flip out — stems, build-up, and drop.",
+        "caption": "A practical breakdown of club flips and stem separation for a bedroom producer, using Auto DJ by Rich Rico as the example. 3 free watermarked flips a day. Repo link in bio.\n\n#AutoDJ #EDM #MusicProducer #Remix #BedroomProducer",
+        "hashtags": [
+          "#AutoDJ",
+          "#EDM",
+          "#MusicProducer",
+          "#Remix",
+          "#BedroomProducer"
+        ],
+        "cta": "3 free watermarked flips a day. Repo link in bio.",
+        "keywords": [
+          "club flips",
+          "stem separation",
+          "AI remix",
+          "EDM"
+        ],
+        "thread": [],
+        "metadata": {
+          "first_2s_hook": {
+            "visual": "Native 9:16. Hard cut at 0.0s with large on-screen hook text in the upper-middle safe zone; the voice starts on the same beat.",
+            "overlay": "Raw demo in. Club flip out — stems, build-up, and drop.",
+            "spoken": "Raw demo in. Club flip out — stems, build-up, and drop."
+          },
+          "on_screen_text": [
+            "Raw demo in. Club flip out — stems, build-up, and drop.",
+            "3 free watermarked flips a day. Repo link in bio."
+          ],
+          "comment_prompt": "Which part would save you the most time first: the setup, the run, or the result?"
+        }
+      },
+      "compliance": {
+        "hashtag_limit": 5,
+        "hashtags_used": 5,
+        "hashtags_dropped": [],
+        "notes": [
+          "Hashtag guard: 5 of max 5 used.",
+          "Hook text must be visible from frame one; captions on every spoken beat."
+        ]
+      },
+      "platform_rules": {
+        "format": "TikTok video",
+        "aspect_ratio": "9:16 (1080x1920), native vertical, no letterboxing",
+        "caption_max_chars": 2200,
+        "max_hashtags": 5,
+        "hashtag_strategy": "Use 3-5 specific tags. One broad niche tag, the rest tightly matched to the video.",
+        "enforcement": [
+          "Hook text on screen from frame one.",
+          "Punchy on-screen hook text that works with sound off.",
+          "Comment-bait or loop ending; no 'like and subscribe' intro.",
+          "Aim for 9-21 seconds unless the payoff needs longer."
+        ]
+      }
+    },
+    "contrarian": {
+      "ok": true,
+      "platform": "tiktok",
+      "format": "TikTok video",
+      "product": "Auto DJ by Rich Rico",
+      "goal": "reach",
+      "hook_used": "Stop chopping stems. Drop any track in. Get a club flip.",
+      "video_angle": "contrarian",
+      "angle_name": "Contrarian Teardown",
+      "target_emotion": "Controversy + curiosity",
+      "first_2s_hook": {
+        "visual": "Native 9:16. Hard cut at 0.0s with large on-screen hook text in the upper-middle safe zone; the voice starts on the same beat.",
+        "overlay": "Stop chopping stems. Drop any track in. Get a club flip.",
+        "spoken": "Stop chopping stems. Drop any track in. Get a club flip."
+      },
+      "retention_loop": [
+        {
+          "t": "0-2s",
+          "beat": "Native vertical hook text plus spoken hook. Motion starts at frame zero."
+        },
+        {
+          "t": "2-5s",
+          "beat": "Escalate: show the problem or the proof, then hard cut."
+        },
+        {
+          "t": "5-9s",
+          "beat": "Show the product doing the job. Punch-in zooms, captions on every beat."
+        },
+        {
+          "t": "9-12s",
+          "beat": "Payoff, loop frame that matches frame one, one specific comment question."
+        }
+      ],
+      "cta": "3 free watermarked flips a day. Repo link in bio.",
+      "keywords": [
+        "club flips",
+        "stem separation",
+        "AI remix",
+        "EDM"
+      ],
+      "hashtags": [
+        "#AutoDJ",
+        "#EDM",
+        "#MusicProducer",
+        "#Remix",
+        "#BedroomProducer"
+      ],
+      "hashtags_dropped": [],
+      "trial": null,
+      "draft": {
+        "format": "TikTok video",
+        "caption": "A practical breakdown of club flips and stem separation for a bedroom producer, using Auto DJ by Rich Rico as the example. 3 free watermarked flips a day. Repo link in bio.\n\n#AutoDJ #EDM #MusicProducer #Remix #BedroomProducer",
+        "caption_length": 225,
+        "hashtags": [
+          "#AutoDJ",
+          "#EDM",
+          "#MusicProducer",
+          "#Remix",
+          "#BedroomProducer"
+        ],
+        "hashtag_count": 5,
+        "on_screen_text": [
+          "Stop chopping stems. Drop any track in. Get a club flip.",
+          "3 free watermarked flips a day. Repo link in bio."
+        ],
+        "ending": {
+          "type": "loop + comment prompt",
+          "loop": "Make the last frame match the first frame so the replay feels intentional.",
+          "comment_prompt": "Which part would save you the most time first: the setup, the run, or the result?"
+        },
+        "aspect_ratio": "9:16"
+      },
+      "queue_fields": {
+        "title": "Stop chopping stems. Drop any track in. Get a club flip.",
+        "caption": "A practical breakdown of club flips and stem separation for a bedroom producer, using Auto DJ by Rich Rico as the example. 3 free watermarked flips a day. Repo link in bio.\n\n#AutoDJ #EDM #MusicProducer #Remix #BedroomProducer",
+        "hashtags": [
+          "#AutoDJ",
+          "#EDM",
+          "#MusicProducer",
+          "#Remix",
+          "#BedroomProducer"
+        ],
+        "cta": "3 free watermarked flips a day. Repo link in bio.",
+        "keywords": [
+          "club flips",
+          "stem separation",
+          "AI remix",
+          "EDM"
+        ],
+        "thread": [],
+        "metadata": {
+          "first_2s_hook": {
+            "visual": "Native 9:16. Hard cut at 0.0s with large on-screen hook text in the upper-middle safe zone; the voice starts on the same beat.",
+            "overlay": "Stop chopping stems. Drop any track in. Get a club flip.",
+            "spoken": "Stop chopping stems. Drop any track in. Get a club flip."
+          },
+          "on_screen_text": [
+            "Stop chopping stems. Drop any track in. Get a club flip.",
+            "3 free watermarked flips a day. Repo link in bio."
+          ],
+          "comment_prompt": "Which part would save you the most time first: the setup, the run, or the result?"
+        }
+      },
+      "compliance": {
+        "hashtag_limit": 5,
+        "hashtags_used": 5,
+        "hashtags_dropped": [],
+        "notes": [
+          "Hashtag guard: 5 of max 5 used.",
+          "Hook text must be visible from frame one; captions on every spoken beat."
+        ]
+      },
+      "platform_rules": {
+        "format": "TikTok video",
+        "aspect_ratio": "9:16 (1080x1920), native vertical, no letterboxing",
+        "caption_max_chars": 2200,
+        "max_hashtags": 5,
+        "hashtag_strategy": "Use 3-5 specific tags. One broad niche tag, the rest tightly matched to the video.",
+        "enforcement": [
+          "Hook text on screen from frame one.",
+          "Punchy on-screen hook text that works with sound off.",
+          "Comment-bait or loop ending; no 'like and subscribe' intro.",
+          "Aim for 9-21 seconds unless the payoff needs longer."
+        ]
+      }
+    },
+    "pov": {
+      "ok": true,
+      "platform": "tiktok",
+      "format": "TikTok video",
+      "product": "Auto DJ by Rich Rico",
+      "goal": "reach",
+      "hook_used": "POV: your unfinished demo just came back a club flip.",
+      "video_angle": "pov",
+      "angle_name": "POV Relatable Pain",
+      "target_emotion": "Relatability + relief",
+      "first_2s_hook": {
+        "visual": "Native 9:16. Hard cut at 0.0s with large on-screen hook text in the upper-middle safe zone; the voice starts on the same beat.",
+        "overlay": "POV: your unfinished demo just came back a club flip.",
+        "spoken": "POV: your unfinished demo just came back a club flip."
+      },
+      "retention_loop": [
+        {
+          "t": "0-2s",
+          "beat": "Native vertical hook text plus spoken hook. Motion starts at frame zero."
+        },
+        {
+          "t": "2-5s",
+          "beat": "Escalate: show the problem or the proof, then hard cut."
+        },
+        {
+          "t": "5-9s",
+          "beat": "Show the product doing the job. Punch-in zooms, captions on every beat."
+        },
+        {
+          "t": "9-12s",
+          "beat": "Payoff, loop frame that matches frame one, one specific comment question."
+        }
+      ],
+      "cta": "3 free watermarked flips a day. Repo link in bio.",
+      "keywords": [
+        "club flips",
+        "stem separation",
+        "AI remix",
+        "EDM"
+      ],
+      "hashtags": [
+        "#AutoDJ",
+        "#EDM",
+        "#MusicProducer",
+        "#Remix",
+        "#BedroomProducer"
+      ],
+      "hashtags_dropped": [],
+      "trial": null,
+      "draft": {
+        "format": "TikTok video",
+        "caption": "A practical breakdown of club flips and stem separation for a bedroom producer, using Auto DJ by Rich Rico as the example. 3 free watermarked flips a day. Repo link in bio.\n\n#AutoDJ #EDM #MusicProducer #Remix #BedroomProducer",
+        "caption_length": 225,
+        "hashtags": [
+          "#AutoDJ",
+          "#EDM",
+          "#MusicProducer",
+          "#Remix",
+          "#BedroomProducer"
+        ],
+        "hashtag_count": 5,
+        "on_screen_text": [
+          "POV: your unfinished demo just came back a club flip.",
+          "3 free watermarked flips a day. Repo link in bio."
+        ],
+        "ending": {
+          "type": "loop + comment prompt",
+          "loop": "Make the last frame match the first frame so the replay feels intentional.",
+          "comment_prompt": "Which part would save you the most time first: the setup, the run, or the result?"
+        },
+        "aspect_ratio": "9:16"
+      },
+      "queue_fields": {
+        "title": "POV: your unfinished demo just came back a club flip.",
+        "caption": "A practical breakdown of club flips and stem separation for a bedroom producer, using Auto DJ by Rich Rico as the example. 3 free watermarked flips a day. Repo link in bio.\n\n#AutoDJ #EDM #MusicProducer #Remix #BedroomProducer",
+        "hashtags": [
+          "#AutoDJ",
+          "#EDM",
+          "#MusicProducer",
+          "#Remix",
+          "#BedroomProducer"
+        ],
+        "cta": "3 free watermarked flips a day. Repo link in bio.",
+        "keywords": [
+          "club flips",
+          "stem separation",
+          "AI remix",
+          "EDM"
+        ],
+        "thread": [],
+        "metadata": {
+          "first_2s_hook": {
+            "visual": "Native 9:16. Hard cut at 0.0s with large on-screen hook text in the upper-middle safe zone; the voice starts on the same beat.",
+            "overlay": "POV: your unfinished demo just came back a club flip.",
+            "spoken": "POV: your unfinished demo just came back a club flip."
+          },
+          "on_screen_text": [
+            "POV: your unfinished demo just came back a club flip.",
+            "3 free watermarked flips a day. Repo link in bio."
+          ],
+          "comment_prompt": "Which part would save you the most time first: the setup, the run, or the result?"
+        }
+      },
+      "compliance": {
+        "hashtag_limit": 5,
+        "hashtags_used": 5,
+        "hashtags_dropped": [],
+        "notes": [
+          "Hashtag guard: 5 of max 5 used.",
+          "Hook text must be visible from frame one; captions on every spoken beat."
+        ]
+      },
+      "platform_rules": {
+        "format": "TikTok video",
+        "aspect_ratio": "9:16 (1080x1920), native vertical, no letterboxing",
+        "caption_max_chars": 2200,
+        "max_hashtags": 5,
+        "hashtag_strategy": "Use 3-5 specific tags. One broad niche tag, the rest tightly matched to the video.",
+        "enforcement": [
+          "Hook text on screen from frame one.",
+          "Punchy on-screen hook text that works with sound off.",
+          "Comment-bait or loop ending; no 'like and subscribe' intro.",
+          "Aim for 9-21 seconds unless the payoff needs longer."
+        ]
+      }
+    }
+  },
+  "youtube_shorts": {
+    "before_after": {
+      "ok": true,
+      "platform": "youtube_shorts",
+      "format": "YouTube Short",
+      "product": "Auto DJ by Rich Rico",
+      "goal": "reach",
+      "hook_used": "Raw demo in. Club flip out — stems, build-up, and drop.",
+      "video_angle": "before_after",
+      "angle_name": "Before/After Proof",
+      "target_emotion": "Proof + disbelief",
+      "first_2s_hook": {
+        "visual": "Native 9:16. Start on the payoff visual with the hook text on screen. No channel intro, no title card.",
+        "overlay": "Raw demo in. Club flip out — stems, build-up, and drop.",
+        "spoken": "Raw demo in. Club flip out — stems, build-up, and drop."
+      },
+      "retention_loop": [
+        {
+          "t": "0-2s",
+          "beat": "Payoff visual plus on-screen hook text. No intro."
+        },
+        {
+          "t": "2-5s",
+          "beat": "Name the problem and who it is for in one sentence."
+        },
+        {
+          "t": "5-9s",
+          "beat": "Product proof with keyword captions; keep the pacing faster than a normal tutorial."
+        },
+        {
+          "t": "9-12s",
+          "beat": "Result, one CTA, loop or specific comment question."
+        }
+      ],
+      "cta": "3 free watermarked flips a day. Repo link in the description.",
+      "keywords": [
+        "club flips",
+        "stem separation",
+        "AI remix"
+      ],
+      "hashtags": [
+        "#AutoDJ",
+        "#EDM",
+        "#Shorts"
+      ],
+      "hashtags_dropped": [],
+      "trial": null,
+      "draft": {
+        "format": "YouTube Short",
+        "title": "Raw demo in. Club flip out — stems, build-up, and drop.",
+        "title_length": 55,
+        "description": "A practical breakdown of club flips and stem separation for a bedroom producer, using Auto DJ by Rich Rico as the example.\n\n3 free watermarked flips a day. Repo link in the description.\n\n#AutoDJ #EDM #Shorts",
+        "description_length": 207,
+        "hashtags": [
+          "#AutoDJ",
+          "#EDM",
+          "#Shorts"
+        ],
+        "hashtag_count": 3,
+        "on_screen_text": [
+          "Raw demo in. Club flip out — stems, build-up, and drop.",
+          "3 free watermarked flips a day. Repo link in the description."
+        ],
+        "ending": {
+          "type": "loop + comment prompt",
+          "loop": "End on the same visual as frame one so the Short loops cleanly.",
+          "comment_prompt": "Which step should get a full breakdown next?"
+        },
+        "aspect_ratio": "9:16"
+      },
+      "queue_fields": {
+        "title": "Raw demo in. Club flip out — stems, build-up, and drop.",
+        "caption": "A practical breakdown of club flips and stem separation for a bedroom producer, using Auto DJ by Rich Rico as the example.\n\n3 free watermarked flips a day. Repo link in the description.\n\n#AutoDJ #EDM #Shorts",
+        "hashtags": [
+          "#AutoDJ",
+          "#EDM",
+          "#Shorts"
+        ],
+        "cta": "3 free watermarked flips a day. Repo link in the description.",
+        "keywords": [
+          "club flips",
+          "stem separation",
+          "AI remix"
+        ],
+        "thread": [],
+        "metadata": {
+          "first_2s_hook": {
+            "visual": "Native 9:16. Start on the payoff visual with the hook text on screen. No channel intro, no title card.",
+            "overlay": "Raw demo in. Club flip out — stems, build-up, and drop.",
+            "spoken": "Raw demo in. Club flip out — stems, build-up, and drop."
+          },
+          "on_screen_text": [
+            "Raw demo in. Club flip out — stems, build-up, and drop.",
+            "3 free watermarked flips a day. Repo link in the description."
+          ],
+          "link": ""
+        }
+      },
+      "compliance": {
+        "hashtag_limit": 3,
+        "hashtags_used": 3,
+        "hashtags_dropped": [],
+        "notes": [
+          "Hashtag guard: 3 of max 3 used.",
+          "Title carries the hook and fits within 100 characters."
+        ]
+      },
+      "platform_rules": {
+        "format": "YouTube Short",
+        "aspect_ratio": "9:16 (1080x1920), native vertical",
+        "title_max_chars": 100,
+        "description_max_chars": 5000,
+        "max_hashtags": 3,
+        "hashtag_strategy": "Use at most 3 hashtags. Only the first 3 show above the title.",
+        "enforcement": [
+          "Title carries the hook and primary keyword, max 100 characters.",
+          "On-screen hook from frame one.",
+          "Loop or comment-bait ending; keep the CTA low-friction."
+        ]
+      }
+    },
+    "contrarian": {
+      "ok": true,
+      "platform": "youtube_shorts",
+      "format": "YouTube Short",
+      "product": "Auto DJ by Rich Rico",
+      "goal": "reach",
+      "hook_used": "Stop chopping stems. Drop any track in. Get a club flip.",
+      "video_angle": "contrarian",
+      "angle_name": "Contrarian Teardown",
+      "target_emotion": "Controversy + curiosity",
+      "first_2s_hook": {
+        "visual": "Native 9:16. Start on the payoff visual with the hook text on screen. No channel intro, no title card.",
+        "overlay": "Stop chopping stems. Drop any track in. Get a club flip.",
+        "spoken": "Stop chopping stems. Drop any track in. Get a club flip."
+      },
+      "retention_loop": [
+        {
+          "t": "0-2s",
+          "beat": "Payoff visual plus on-screen hook text. No intro."
+        },
+        {
+          "t": "2-5s",
+          "beat": "Name the problem and who it is for in one sentence."
+        },
+        {
+          "t": "5-9s",
+          "beat": "Product proof with keyword captions; keep the pacing faster than a normal tutorial."
+        },
+        {
+          "t": "9-12s",
+          "beat": "Result, one CTA, loop or specific comment question."
+        }
+      ],
+      "cta": "3 free watermarked flips a day. Repo link in the description.",
+      "keywords": [
+        "club flips",
+        "stem separation",
+        "AI remix"
+      ],
+      "hashtags": [
+        "#AutoDJ",
+        "#EDM",
+        "#Shorts"
+      ],
+      "hashtags_dropped": [],
+      "trial": null,
+      "draft": {
+        "format": "YouTube Short",
+        "title": "Stop chopping stems. Drop any track in. Get a club flip.",
+        "title_length": 56,
+        "description": "A practical breakdown of club flips and stem separation for a bedroom producer, using Auto DJ by Rich Rico as the example.\n\n3 free watermarked flips a day. Repo link in the description.\n\n#AutoDJ #EDM #Shorts",
+        "description_length": 207,
+        "hashtags": [
+          "#AutoDJ",
+          "#EDM",
+          "#Shorts"
+        ],
+        "hashtag_count": 3,
+        "on_screen_text": [
+          "Stop chopping stems. Drop any track in. Get a club flip.",
+          "3 free watermarked flips a day. Repo link in the description."
+        ],
+        "ending": {
+          "type": "loop + comment prompt",
+          "loop": "End on the same visual as frame one so the Short loops cleanly.",
+          "comment_prompt": "Which step should get a full breakdown next?"
+        },
+        "aspect_ratio": "9:16"
+      },
+      "queue_fields": {
+        "title": "Stop chopping stems. Drop any track in. Get a club flip.",
+        "caption": "A practical breakdown of club flips and stem separation for a bedroom producer, using Auto DJ by Rich Rico as the example.\n\n3 free watermarked flips a day. Repo link in the description.\n\n#AutoDJ #EDM #Shorts",
+        "hashtags": [
+          "#AutoDJ",
+          "#EDM",
+          "#Shorts"
+        ],
+        "cta": "3 free watermarked flips a day. Repo link in the description.",
+        "keywords": [
+          "club flips",
+          "stem separation",
+          "AI remix"
+        ],
+        "thread": [],
+        "metadata": {
+          "first_2s_hook": {
+            "visual": "Native 9:16. Start on the payoff visual with the hook text on screen. No channel intro, no title card.",
+            "overlay": "Stop chopping stems. Drop any track in. Get a club flip.",
+            "spoken": "Stop chopping stems. Drop any track in. Get a club flip."
+          },
+          "on_screen_text": [
+            "Stop chopping stems. Drop any track in. Get a club flip.",
+            "3 free watermarked flips a day. Repo link in the description."
+          ],
+          "link": ""
+        }
+      },
+      "compliance": {
+        "hashtag_limit": 3,
+        "hashtags_used": 3,
+        "hashtags_dropped": [],
+        "notes": [
+          "Hashtag guard: 3 of max 3 used.",
+          "Title carries the hook and fits within 100 characters."
+        ]
+      },
+      "platform_rules": {
+        "format": "YouTube Short",
+        "aspect_ratio": "9:16 (1080x1920), native vertical",
+        "title_max_chars": 100,
+        "description_max_chars": 5000,
+        "max_hashtags": 3,
+        "hashtag_strategy": "Use at most 3 hashtags. Only the first 3 show above the title.",
+        "enforcement": [
+          "Title carries the hook and primary keyword, max 100 characters.",
+          "On-screen hook from frame one.",
+          "Loop or comment-bait ending; keep the CTA low-friction."
+        ]
+      }
+    },
+    "pov": {
+      "ok": true,
+      "platform": "youtube_shorts",
+      "format": "YouTube Short",
+      "product": "Auto DJ by Rich Rico",
+      "goal": "reach",
+      "hook_used": "POV: your unfinished demo just came back a club flip.",
+      "video_angle": "pov",
+      "angle_name": "POV Relatable Pain",
+      "target_emotion": "Relatability + relief",
+      "first_2s_hook": {
+        "visual": "Native 9:16. Start on the payoff visual with the hook text on screen. No channel intro, no title card.",
+        "overlay": "POV: your unfinished demo just came back a club flip.",
+        "spoken": "POV: your unfinished demo just came back a club flip."
+      },
+      "retention_loop": [
+        {
+          "t": "0-2s",
+          "beat": "Payoff visual plus on-screen hook text. No intro."
+        },
+        {
+          "t": "2-5s",
+          "beat": "Name the problem and who it is for in one sentence."
+        },
+        {
+          "t": "5-9s",
+          "beat": "Product proof with keyword captions; keep the pacing faster than a normal tutorial."
+        },
+        {
+          "t": "9-12s",
+          "beat": "Result, one CTA, loop or specific comment question."
+        }
+      ],
+      "cta": "3 free watermarked flips a day. Repo link in the description.",
+      "keywords": [
+        "club flips",
+        "stem separation",
+        "AI remix"
+      ],
+      "hashtags": [
+        "#AutoDJ",
+        "#EDM",
+        "#Shorts"
+      ],
+      "hashtags_dropped": [],
+      "trial": null,
+      "draft": {
+        "format": "YouTube Short",
+        "title": "POV: your unfinished demo just came back a club flip.",
+        "title_length": 53,
+        "description": "A practical breakdown of club flips and stem separation for a bedroom producer, using Auto DJ by Rich Rico as the example.\n\n3 free watermarked flips a day. Repo link in the description.\n\n#AutoDJ #EDM #Shorts",
+        "description_length": 207,
+        "hashtags": [
+          "#AutoDJ",
+          "#EDM",
+          "#Shorts"
+        ],
+        "hashtag_count": 3,
+        "on_screen_text": [
+          "POV: your unfinished demo just came back a club flip.",
+          "3 free watermarked flips a day. Repo link in the description."
+        ],
+        "ending": {
+          "type": "loop + comment prompt",
+          "loop": "End on the same visual as frame one so the Short loops cleanly.",
+          "comment_prompt": "Which step should get a full breakdown next?"
+        },
+        "aspect_ratio": "9:16"
+      },
+      "queue_fields": {
+        "title": "POV: your unfinished demo just came back a club flip.",
+        "caption": "A practical breakdown of club flips and stem separation for a bedroom producer, using Auto DJ by Rich Rico as the example.\n\n3 free watermarked flips a day. Repo link in the description.\n\n#AutoDJ #EDM #Shorts",
+        "hashtags": [
+          "#AutoDJ",
+          "#EDM",
+          "#Shorts"
+        ],
+        "cta": "3 free watermarked flips a day. Repo link in the description.",
+        "keywords": [
+          "club flips",
+          "stem separation",
+          "AI remix"
+        ],
+        "thread": [],
+        "metadata": {
+          "first_2s_hook": {
+            "visual": "Native 9:16. Start on the payoff visual with the hook text on screen. No channel intro, no title card.",
+            "overlay": "POV: your unfinished demo just came back a club flip.",
+            "spoken": "POV: your unfinished demo just came back a club flip."
+          },
+          "on_screen_text": [
+            "POV: your unfinished demo just came back a club flip.",
+            "3 free watermarked flips a day. Repo link in the description."
+          ],
+          "link": ""
+        }
+      },
+      "compliance": {
+        "hashtag_limit": 3,
+        "hashtags_used": 3,
+        "hashtags_dropped": [],
+        "notes": [
+          "Hashtag guard: 3 of max 3 used.",
+          "Title carries the hook and fits within 100 characters."
+        ]
+      },
+      "platform_rules": {
+        "format": "YouTube Short",
+        "aspect_ratio": "9:16 (1080x1920), native vertical",
+        "title_max_chars": 100,
+        "description_max_chars": 5000,
+        "max_hashtags": 3,
+        "hashtag_strategy": "Use at most 3 hashtags. Only the first 3 show above the title.",
+        "enforcement": [
+          "Title carries the hook and primary keyword, max 100 characters.",
+          "On-screen hook from frame one.",
+          "Loop or comment-bait ending; keep the CTA low-friction."
+        ]
+      }
+    }
+  },
+  "x": {
+    "before_after": {
+      "ok": true,
+      "platform": "x",
+      "format": "X thread",
+      "product": "Auto DJ by Rich Rico",
+      "goal": "reach",
+      "hook_used": "Raw demo in. Club flip out — stems, build-up, and drop.",
+      "video_angle": "before_after",
+      "angle_name": "Before/After Proof",
+      "target_emotion": "Proof + disbelief",
+      "first_2s_hook": {
+        "visual": "Post 1 only. It must make sense alone and earn the tap into post 2. No link in post 1.",
+        "overlay": "Raw demo in. Club flip out — stems, build-up, and drop.",
+        "spoken": "Raw demo in. Club flip out — stems, build-up, and drop."
+      },
+      "retention_loop": [
+        {
+          "t": "Post 1",
+          "beat": "Standalone hook, no link, no hashtag stuffing. Earn the tap into post 2."
+        },
+        {
+          "t": "Posts 2-3",
+          "beat": "Name the old way and the cost. Keep one idea per post."
+        },
+        {
+          "t": "Posts 4-5",
+          "beat": "Show the mechanism or the steps. Use a list only when it adds clarity."
+        },
+        {
+          "t": "Last post",
+          "beat": "Recap in one line. One low-friction CTA. Link goes last, never in post 1."
+        }
+      ],
+      "cta": "3 free watermarked flips a day. Open-source repo link is on the profile.",
+      "keywords": [
+        "club flips",
+        "stem separation",
+        "AI remix"
+      ],
+      "hashtags": [],
+      "hashtags_dropped": [],
+      "trial": null,
+      "draft": {
+        "format": "X thread",
+        "thread": [
+          "Raw demo in. Club flip out — stems, build-up, and drop.",
+          "The old way: more manual work around club flips. It feels productive, but it hides the real cost: slower results and no proof that any of it works.",
+          "The shift: Auto DJ by Rich Rico turns club flips into one repeatable process. Same input, same flow, inspectable output.",
+          "The before/after proof in three checks: 1. The raw input 2. The product doing the work 3. An output you can verify yourself",
+          "Proof check: skip any highlight reel that hides the before state. Ask for the raw run and the after result. That is the standard a bedroom producer should accept.",
+          "3 free watermarked flips a day. Open-source repo link is on the profile."
+        ],
+        "thread_length": 6,
+        "character_counts": [
+          55,
+          147,
+          120,
+          123,
+          162,
+          72
+        ],
+        "hashtags": [],
+        "hashtag_count": 0,
+        "first_post": "Raw demo in. Club flip out — stems, build-up, and drop.",
+        "media_note": "Attach the 9:16 clip to post 1 if you have video. Keep the link out of post 1."
+      },
+      "queue_fields": {
+        "title": "",
+        "caption": "Raw demo in. Club flip out — stems, build-up, and drop.",
+        "hashtags": [],
+        "cta": "3 free watermarked flips a day. Open-source repo link is on the profile.",
+        "keywords": [
+          "club flips",
+          "stem separation",
+          "AI remix"
+        ],
+        "thread": [
+          "Raw demo in. Club flip out — stems, build-up, and drop.",
+          "The old way: more manual work around club flips. It feels productive, but it hides the real cost: slower results and no proof that any of it works.",
+          "The shift: Auto DJ by Rich Rico turns club flips into one repeatable process. Same input, same flow, inspectable output.",
+          "The before/after proof in three checks: 1. The raw input 2. The product doing the work 3. An output you can verify yourself",
+          "Proof check: skip any highlight reel that hides the before state. Ask for the raw run and the after result. That is the standard a bedroom producer should accept.",
+          "3 free watermarked flips a day. Open-source repo link is on the profile."
+        ],
+        "metadata": {
+          "first_2s_hook": {
+            "visual": "Post 1 only. It must make sense alone and earn the tap into post 2. No link in post 1.",
+            "overlay": "Raw demo in. Club flip out — stems, build-up, and drop.",
+            "spoken": "Raw demo in. Club flip out — stems, build-up, and drop."
+          },
+          "hashtags_dropped": [],
+          "link": ""
+        }
+      },
+      "compliance": {
+        "hashtag_limit": 2,
+        "hashtags_used": 0,
+        "hashtags_dropped": [],
+        "notes": [
+          "Every post is capped at 280 characters.",
+          "Post 1 has no link and no hashtag stuffing."
+        ]
+      },
+      "platform_rules": {
+        "format": "X thread",
+        "post_max_chars": 280,
+        "max_hashtags": 2,
+        "hashtag_strategy": "Avoid hashtags in body copy. Use 0-2 only if they add real context.",
+        "enforcement": [
+          "Every post is at most 280 characters.",
+          "Post 1 must stand alone as a hook. Keep links out of post 1.",
+          "No hashtag stuffing. Thread length target: 4-8 posts."
+        ]
+      }
+    },
+    "contrarian": {
+      "ok": true,
+      "platform": "x",
+      "format": "X thread",
+      "product": "Auto DJ by Rich Rico",
+      "goal": "reach",
+      "hook_used": "Stop chopping stems. Drop any track in. Get a club flip.",
+      "video_angle": "contrarian",
+      "angle_name": "Contrarian Teardown",
+      "target_emotion": "Controversy + curiosity",
+      "first_2s_hook": {
+        "visual": "Post 1 only. It must make sense alone and earn the tap into post 2. No link in post 1.",
+        "overlay": "Stop chopping stems. Drop any track in. Get a club flip.",
+        "spoken": "Stop chopping stems. Drop any track in. Get a club flip."
+      },
+      "retention_loop": [
+        {
+          "t": "Post 1",
+          "beat": "Standalone hook, no link, no hashtag stuffing. Earn the tap into post 2."
+        },
+        {
+          "t": "Posts 2-3",
+          "beat": "Name the old way and the cost. Keep one idea per post."
+        },
+        {
+          "t": "Posts 4-5",
+          "beat": "Show the mechanism or the steps. Use a list only when it adds clarity."
+        },
+        {
+          "t": "Last post",
+          "beat": "Recap in one line. One low-friction CTA. Link goes last, never in post 1."
+        }
+      ],
+      "cta": "3 free watermarked flips a day. Open-source repo link is on the profile.",
+      "keywords": [
+        "club flips",
+        "stem separation",
+        "AI remix"
+      ],
+      "hashtags": [],
+      "hashtags_dropped": [],
+      "trial": null,
+      "draft": {
+        "format": "X thread",
+        "thread": [
+          "Stop chopping stems. Drop any track in. Get a club flip.",
+          "The old way: more manual work around club flips. It feels productive, but it hides the real cost: slower results and no proof that any of it works.",
+          "The shift: Auto DJ by Rich Rico turns club flips into one repeatable process. Same input, same flow, inspectable output.",
+          "The contrarian take in three checks: 1. The raw input 2. The product doing the work 3. An output you can verify yourself",
+          "Proof check: skip any highlight reel that hides the before state. Ask for the raw run and the after result. That is the standard a bedroom producer should accept.",
+          "3 free watermarked flips a day. Open-source repo link is on the profile."
+        ],
+        "thread_length": 6,
+        "character_counts": [
+          56,
+          147,
+          120,
+          120,
+          162,
+          72
+        ],
+        "hashtags": [],
+        "hashtag_count": 0,
+        "first_post": "Stop chopping stems. Drop any track in. Get a club flip.",
+        "media_note": "Attach the 9:16 clip to post 1 if you have video. Keep the link out of post 1."
+      },
+      "queue_fields": {
+        "title": "",
+        "caption": "Stop chopping stems. Drop any track in. Get a club flip.",
+        "hashtags": [],
+        "cta": "3 free watermarked flips a day. Open-source repo link is on the profile.",
+        "keywords": [
+          "club flips",
+          "stem separation",
+          "AI remix"
+        ],
+        "thread": [
+          "Stop chopping stems. Drop any track in. Get a club flip.",
+          "The old way: more manual work around club flips. It feels productive, but it hides the real cost: slower results and no proof that any of it works.",
+          "The shift: Auto DJ by Rich Rico turns club flips into one repeatable process. Same input, same flow, inspectable output.",
+          "The contrarian take in three checks: 1. The raw input 2. The product doing the work 3. An output you can verify yourself",
+          "Proof check: skip any highlight reel that hides the before state. Ask for the raw run and the after result. That is the standard a bedroom producer should accept.",
+          "3 free watermarked flips a day. Open-source repo link is on the profile."
+        ],
+        "metadata": {
+          "first_2s_hook": {
+            "visual": "Post 1 only. It must make sense alone and earn the tap into post 2. No link in post 1.",
+            "overlay": "Stop chopping stems. Drop any track in. Get a club flip.",
+            "spoken": "Stop chopping stems. Drop any track in. Get a club flip."
+          },
+          "hashtags_dropped": [],
+          "link": ""
+        }
+      },
+      "compliance": {
+        "hashtag_limit": 2,
+        "hashtags_used": 0,
+        "hashtags_dropped": [],
+        "notes": [
+          "Every post is capped at 280 characters.",
+          "Post 1 has no link and no hashtag stuffing."
+        ]
+      },
+      "platform_rules": {
+        "format": "X thread",
+        "post_max_chars": 280,
+        "max_hashtags": 2,
+        "hashtag_strategy": "Avoid hashtags in body copy. Use 0-2 only if they add real context.",
+        "enforcement": [
+          "Every post is at most 280 characters.",
+          "Post 1 must stand alone as a hook. Keep links out of post 1.",
+          "No hashtag stuffing. Thread length target: 4-8 posts."
+        ]
+      }
+    },
+    "pov": {
+      "ok": true,
+      "platform": "x",
+      "format": "X thread",
+      "product": "Auto DJ by Rich Rico",
+      "goal": "reach",
+      "hook_used": "POV: your unfinished demo just came back a club flip.",
+      "video_angle": "pov",
+      "angle_name": "POV Relatable Pain",
+      "target_emotion": "Relatability + relief",
+      "first_2s_hook": {
+        "visual": "Post 1 only. It must make sense alone and earn the tap into post 2. No link in post 1.",
+        "overlay": "POV: your unfinished demo just came back a club flip.",
+        "spoken": "POV: your unfinished demo just came back a club flip."
+      },
+      "retention_loop": [
+        {
+          "t": "Post 1",
+          "beat": "Standalone hook, no link, no hashtag stuffing. Earn the tap into post 2."
+        },
+        {
+          "t": "Posts 2-3",
+          "beat": "Name the old way and the cost. Keep one idea per post."
+        },
+        {
+          "t": "Posts 4-5",
+          "beat": "Show the mechanism or the steps. Use a list only when it adds clarity."
+        },
+        {
+          "t": "Last post",
+          "beat": "Recap in one line. One low-friction CTA. Link goes last, never in post 1."
+        }
+      ],
+      "cta": "3 free watermarked flips a day. Open-source repo link is on the profile.",
+      "keywords": [
+        "club flips",
+        "stem separation",
+        "AI remix"
+      ],
+      "hashtags": [],
+      "hashtags_dropped": [],
+      "trial": null,
+      "draft": {
+        "format": "X thread",
+        "thread": [
+          "POV: your unfinished demo just came back a club flip.",
+          "The old way: more manual work around club flips. It feels productive, but it hides the real cost: slower results and no proof that any of it works.",
+          "The shift: Auto DJ by Rich Rico turns club flips into one repeatable process. Same input, same flow, inspectable output.",
+          "The POV in three checks: 1. The raw input 2. The product doing the work 3. An output you can verify yourself",
+          "Proof check: skip any highlight reel that hides the before state. Ask for the raw run and the after result. That is the standard a bedroom producer should accept.",
+          "3 free watermarked flips a day. Open-source repo link is on the profile."
+        ],
+        "thread_length": 6,
+        "character_counts": [
+          53,
+          147,
+          120,
+          108,
+          162,
+          72
+        ],
+        "hashtags": [],
+        "hashtag_count": 0,
+        "first_post": "POV: your unfinished demo just came back a club flip.",
+        "media_note": "Attach the 9:16 clip to post 1 if you have video. Keep the link out of post 1."
+      },
+      "queue_fields": {
+        "title": "",
+        "caption": "POV: your unfinished demo just came back a club flip.",
+        "hashtags": [],
+        "cta": "3 free watermarked flips a day. Open-source repo link is on the profile.",
+        "keywords": [
+          "club flips",
+          "stem separation",
+          "AI remix"
+        ],
+        "thread": [
+          "POV: your unfinished demo just came back a club flip.",
+          "The old way: more manual work around club flips. It feels productive, but it hides the real cost: slower results and no proof that any of it works.",
+          "The shift: Auto DJ by Rich Rico turns club flips into one repeatable process. Same input, same flow, inspectable output.",
+          "The POV in three checks: 1. The raw input 2. The product doing the work 3. An output you can verify yourself",
+          "Proof check: skip any highlight reel that hides the before state. Ask for the raw run and the after result. That is the standard a bedroom producer should accept.",
+          "3 free watermarked flips a day. Open-source repo link is on the profile."
+        ],
+        "metadata": {
+          "first_2s_hook": {
+            "visual": "Post 1 only. It must make sense alone and earn the tap into post 2. No link in post 1.",
+            "overlay": "POV: your unfinished demo just came back a club flip.",
+            "spoken": "POV: your unfinished demo just came back a club flip."
+          },
+          "hashtags_dropped": [],
+          "link": ""
+        }
+      },
+      "compliance": {
+        "hashtag_limit": 2,
+        "hashtags_used": 0,
+        "hashtags_dropped": [],
+        "notes": [
+          "Every post is capped at 280 characters.",
+          "Post 1 has no link and no hashtag stuffing."
+        ]
+      },
+      "platform_rules": {
+        "format": "X thread",
+        "post_max_chars": 280,
+        "max_hashtags": 2,
+        "hashtag_strategy": "Avoid hashtags in body copy. Use 0-2 only if they add real context.",
+        "enforcement": [
+          "Every post is at most 280 characters.",
+          "Post 1 must stand alone as a hook. Keep links out of post 1.",
+          "No hashtag stuffing. Thread length target: 4-8 posts."
+        ]
+      }
+    }
+  }
+}

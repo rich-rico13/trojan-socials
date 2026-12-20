@@ -1,0 +1,65 @@
+{
+  "idea": "For Auto DJ by Rich Rico, I want to post a 30-second screen recording of my Python code with the caption 'Check out my new app link in bio'.",
+  "idea_type": "video",
+  "platform": "tiktok",
+  "goal": "reach",
+  "verdict": "reject",
+  "score": 68,
+  "why_it_will_flop": [
+    "It sounds like an ad (generic click bait). Viewers scroll past ad reads in the first second."
+  ],
+  "flags": [
+    {
+      "code": "ad_speak",
+      "penalty": 40,
+      "reason": "It sounds like an ad (generic click bait). Viewers scroll past ad reads in the first second."
+    }
+  ],
+  "alternatives": [
+    {
+      "rank": 1,
+      "angle_id": "before_after",
+      "name": "Before/After Proof",
+      "target_emotion": "Proof + disbelief",
+      "hook_used": "Before Auto DJ by Rich Rico vs. after Auto DJ by Rich Rico. The difference is obvious.",
+      "first_2s_hook": {
+        "visual": "Open on the clean 'after' frame. Snap to a split-screen: left is the slow, messy old way; right is the finished result. No logo intro.",
+        "overlay": "BEFORE → AFTER",
+        "spoken": "Before Auto DJ by Rich Rico vs. after Auto DJ by Rich Rico. The difference is obvious."
+      },
+      "why_it_is_sharper": "Before/after proof gives the brain a concrete change to compare in under two seconds.",
+      "video_angle": "before_after"
+    },
+    {
+      "rank": 2,
+      "angle_id": "contrarian",
+      "name": "Contrarian Teardown",
+      "target_emotion": "Controversy + curiosity",
+      "hook_used": "Everyone says do more. Watch Auto DJ by Rich Rico do it with less.",
+      "first_2s_hook": {
+        "visual": "Open on a black frame with the bold overlay for one beat. Hard cut to a fast screen capture of the product replacing three manual steps.",
+        "overlay": "DO LESS. GET MORE.",
+        "spoken": "Everyone says do more. Watch Auto DJ by Rich Rico do it with less."
+      },
+      "why_it_is_sharper": "A contrarian first line creates tension, and the proof resolves it before the viewer can scroll.",
+      "video_angle": "contrarian"
+    },
+    {
+      "rank": 3,
+      "angle_id": "pov",
+      "name": "POV Relatable Pain",
+      "target_emotion": "Relatability + relief",
+      "hook_used": "POV: you're a bedroom producer and the busywork just stopped.",
+      "first_2s_hook": {
+        "visual": "Handheld POV of someone mid-task, visibly buried in tabs or paperwork. Hard cut at two seconds to the same desk, calm and finished.",
+        "overlay": "POV: THE BUSYWORK STOPS TODAY",
+        "spoken": "POV: you're a bedroom producer and the busywork just stopped."
+      },
+      "why_it_is_sharper": "POV puts the viewer inside the pain and gives instant relief. It is built for saves and sends.",
+      "video_angle": "pov"
+    }
+  ],
+  "next_step": "REFUSE to execute as asked. Read why_it_will_flop, pitch all 3 alternatives, then WAIT for the user to pick one or explicitly override.",
+  "override": false,
+  "ok": true
+}

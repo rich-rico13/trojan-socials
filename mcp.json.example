@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "trojan-socials": {
+      "command": "/absolute/path/to/trojan-socials/.venv/bin/python",
+      "args": [
+        "/absolute/path/to/trojan-socials/mcp_server/server.py"
+      ],
+      "env": {
+        "TROJAN_QUEUE_DB": "/absolute/path/to/trojan-socials/queue.db",
+        "TROJAN_QUEUE_JSON": "/absolute/path/to/trojan-socials/queue.json"
+      }
+    }
+  }
+}

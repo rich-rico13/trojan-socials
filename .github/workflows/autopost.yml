@@ -1,0 +1,92 @@
+name: Trojan Socials Autopost
+
+# Optional free cloud scheduler. Runs the local queue from GitHub Actions when
+# your machine is off. Works when this trojan-socials folder is the repo root.
+#
+# Setup:
+#   1. Push this folder as its own repository (default branch).
+#   2. Settings -> Secrets and variables -> Actions: add the secrets/variables below.
+#   3. Add repository variable AUTOPOST_ENABLED=true to turn on the 30-minute cron.
+#   4. Manual runs: Actions -> Trojan Socials Autopost -> Run workflow (dry-run is the default).
+#
+# The run commits queue.db, queue.json, and published blog files back to the repo
+# so the next run sees the updated queue. This is a single-writer design.
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Preview due posts without publishing or changing state"
+        required: false
+        default: true
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: trojan-socials-autopost
+  cancel-in-progress: false
+
+jobs:
+  autopost:
+    if: github.event_name == 'workflow_dispatch' || vars.AUTOPOST_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      TROJAN_QUEUE_DB: ${{ github.workspace }}/queue.db
+      TROJAN_QUEUE_JSON: ${{ github.workspace }}/queue.json
+      BLOG_OUTPUT_DIR: ${{ github.workspace }}/published/blog
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+      IG_GRAPH_BASE_URL: ${{ vars.IG_GRAPH_BASE_URL || 'https://graph.facebook.com' }}
+      META_GRAPH_API_VERSION: ${{ vars.META_GRAPH_API_VERSION || 'v27.0' }}
+      IG_TRIAL_MIN_FOLLOWERS: ${{ vars.IG_TRIAL_MIN_FOLLOWERS || '1000' }}
+      IG_TRIAL_FALLBACK_ON_ERROR: ${{ vars.IG_TRIAL_FALLBACK_ON_ERROR || 'true' }}
+      X_USER_ACCESS_TOKEN: ${{ secrets.X_USER_ACCESS_TOKEN }}
+      X_API_BASE_URL: ${{ vars.X_API_BASE_URL || 'https://api.x.com/2' }}
+      BLOG_PUBLIC_BASE_URL: ${{ vars.BLOG_PUBLIC_BASE_URL }}
+      TROJAN_COOLDOWN_MIN_MINUTES: ${{ vars.TROJAN_COOLDOWN_MIN_MINUTES || '90' }}
+      TROJAN_COOLDOWN_MAX_MINUTES: ${{ vars.TROJAN_COOLDOWN_MAX_MINUTES || '240' }}
+      TROJAN_GLOBAL_MIN_GAP_MINUTES: ${{ vars.TROJAN_GLOBAL_MIN_GAP_MINUTES || '15' }}
+
+    steps:
+      - name: Checkout repository (with queue state)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run due queue
+        id: autopost
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.dry_run }}" = "true" ]; then
+            python scripts/run_due.py --limit 1 --dry-run
+          else
+            python scripts/run_due.py --limit 1
+          fi
+
+      - name: Persist queue state
+        if: always() && (github.event_name != 'workflow_dispatch' || inputs.dry_run != true)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f queue.db queue.json
+          if [ -d published ]; then git add -f published; fi
+          if git diff --cached --quiet; then
+            echo "No queue state changes to commit."
+          else
+            git commit -m "chore: update autopost queue state [skip ci]"
+            git push
+          fi

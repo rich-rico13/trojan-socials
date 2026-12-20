@@ -1,0 +1,26 @@
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Local state and generated content
+queue.db
+queue.db-*
+queue.json.tmp
+published/
+data/
+spawned_sites/
+*.log
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

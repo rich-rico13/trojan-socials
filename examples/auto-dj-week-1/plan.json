@@ -1,0 +1,145 @@
+{
+  "verdict": "approve",
+  "status": "ready_for_angle_pick",
+  "product": "Auto DJ by Rich Rico",
+  "platform": "tiktok",
+  "platform_format": "TikTok video",
+  "goal": "reach",
+  "audience": "a bedroom producer",
+  "offer": "Throw any track in and get a club/EDM flip with stems, build-up, and a drop. 3 free watermarked flips a day, open-source on GitHub",
+  "brand_voice": "direct, proof-led, zero hype",
+  "core_pitch": "Auto DJ by Rich Rico: Throw any track in and get a club/EDM flip with stems, build-up, and a drop. 3 free watermarked flips a day, open-source on GitHub.",
+  "variant": 1,
+  "angles": [
+    {
+      "angle_id": "before_after",
+      "video_angle": "before_after",
+      "name": "Before/After Proof",
+      "target_emotion": "Proof + disbelief",
+      "hook_used": "Raw demo in. Club flip out — stems, build-up, and drop.",
+      "first_2s_hook": {
+        "visual": "Flash the finished club flip at 0.0s, then snap to a split-screen: left is the raw demo in a cluttered DAW timeline; right is Auto DJ with separated stems and the finished drop. No logo intro.",
+        "overlay": "RAW DEMO → CLUB FLIP",
+        "spoken": "Raw demo in. Club flip out — stems, build-up, and drop."
+      },
+      "retention_loop": [
+        {
+          "t": "0-2s",
+          "beat": "Pattern interrupt. Flash the 'after' frame at 0.0s, then snap to the split. Overlay RAW DEMO → CLUB FLIP. Say: 'Raw demo in. Club flip out — stems, build-up, and drop.'"
+        },
+        {
+          "t": "2-5s",
+          "beat": "Prove it is real. One unedited close-up or screen capture of Auto DJ by Rich Rico doing the work. Hard cut on every click."
+        },
+        {
+          "t": "5-9s",
+          "beat": "Show the exact job a bedroom producer cares about. Caption the outcome, not a feature list."
+        },
+        {
+          "t": "9-12s",
+          "beat": "Payoff shot. Hold one beat, drop the CTA overlay, and loop back to the 'after' frame."
+        }
+      ],
+      "visual_setting": "split-screen home studio: left side cool gray with a cluttered DAW timeline, right side warm club-style neon light with a clean Auto DJ screen",
+      "why_it_works": "Before/after proof gives the brain a concrete change to compare in under two seconds.",
+      "cta": "3 free watermarked flips a day. Open-source repo link in bio.",
+      "format": "TikTok video (9:16)",
+      "format_family": "video"
+    },
+    {
+      "angle_id": "contrarian",
+      "video_angle": "contrarian",
+      "name": "Contrarian Teardown",
+      "target_emotion": "Controversy + curiosity",
+      "hook_used": "Stop chopping stems. Drop any track in. Get a club flip.",
+      "first_2s_hook": {
+        "visual": "Open on a black frame with bold text, then hard cut to a producer at a monitor showing a cluttered DAW timeline being replaced by one clean Auto DJ run.",
+        "overlay": "STOP CHOPPING STEMS",
+        "spoken": "Stop chopping stems. Drop any track in. Get a club flip."
+      },
+      "retention_loop": [
+        {
+          "t": "0-2s",
+          "beat": "Open on the claim. Bold text, no talking head. Flat, confident delivery: 'Stop chopping stems. Drop any track in. Get a club flip.'"
+        },
+        {
+          "t": "2-5s",
+          "beat": "Show the 'old way' in three fast cuts. Put a red X on each manual step."
+        },
+        {
+          "t": "5-9s",
+          "beat": "Show Auto DJ by Rich Rico doing the same job in one clean flow. Zoom in on the moment that matters."
+        },
+        {
+          "t": "9-12s",
+          "beat": "Cut to the result. CTA overlay. End on the same bold frame as frame one for a seamless loop."
+        }
+      ],
+      "visual_setting": "matte black home studio with one hard side light, a glowing monitor showing an audio waveform, and studio headphones on the desk",
+      "why_it_works": "A contrarian first line creates tension, and the proof resolves it before the viewer can scroll.",
+      "cta": "3 free watermarked flips a day. Open-source repo link in bio.",
+      "format": "TikTok video (9:16)",
+      "format_family": "video"
+    },
+    {
+      "angle_id": "pov",
+      "video_angle": "pov",
+      "name": "POV Relatable Pain",
+      "target_emotion": "Relatability + relief",
+      "hook_used": "POV: your unfinished demo just came back a club flip.",
+      "first_2s_hook": {
+        "visual": "Handheld POV of a cluttered home-studio desk with an unfinished demo on the laptop. Hard cut at two seconds to the same desk, calm, with the finished club flip on screen.",
+        "overlay": "POV: DEMO → CLUB FLIP",
+        "spoken": "POV: your unfinished demo just came back a club flip."
+      },
+      "retention_loop": [
+        {
+          "t": "0-2s",
+          "beat": "Start in the middle of the pain. No setup. Shaky handheld energy. Say: 'POV: your unfinished demo just came back a club flip.'"
+        },
+        {
+          "t": "2-5s",
+          "beat": "Hard cut to calm. Auto DJ by Rich Rico is already open and working. Let the silence sell the relief."
+        },
+        {
+          "t": "5-9s",
+          "beat": "Three quick proof cuts: input, one click, finished result. Keep each cut under two seconds."
+        },
+        {
+          "t": "9-12s",
+          "beat": "Return to the calm desk for the CTA. End on the same frame as the cut for a loop."
+        }
+      ],
+      "visual_setting": "real home studio from a first-person viewpoint: cluttered desk, laptop with a half-finished demo, studio headphones, soft morning window light",
+      "why_it_works": "POV puts the viewer inside the pain and gives instant relief. It is built for saves and sends.",
+      "cta": "3 free watermarked flips a day. Open-source repo link in bio.",
+      "format": "TikTok video (9:16)",
+      "format_family": "video"
+    }
+  ],
+  "platform_rules": {
+    "format": "TikTok video",
+    "aspect_ratio": "9:16 (1080x1920), native vertical, no letterboxing",
+    "caption_max_chars": 2200,
+    "max_hashtags": 5,
+    "hashtag_strategy": "Use 3-5 specific tags. One broad niche tag, the rest tightly matched to the video.",
+    "enforcement": [
+      "Hook text on screen from frame one.",
+      "Punchy on-screen hook text that works with sound off.",
+      "Comment-bait or loop ending; no 'like and subscribe' intro.",
+      "Aim for 9-21 seconds unless the payoff needs longer."
+    ]
+  },
+  "experiment_design": {
+    "angles_per_batch": 3,
+    "rule": "Same core pitch, three different hooks and visual settings. Never post the same edit three times.",
+    "rollout": "Run one angle per slot on tiktok, in order, with the queue's randomized cooldown. Do not schedule the three angles back-to-back.",
+    "decision_rule": "After each post has metrics, call log_metrics, then analyze_winners. Double down on the winning hook pattern and angle. Retire the weakest."
+  },
+  "assumptions": [
+    "No performance numbers are invented. Add real proof only from the user's data."
+  ],
+  "idea_evaluation": null,
+  "next_step": "Present these 3 angles. WAIT for the user to pick one or explicitly override before calling write_video_prompts, draft_posts, or schedule_post.",
+  "ok": true
+}

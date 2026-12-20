@@ -1,0 +1,676 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-20T01:57:33Z",
+  "queue_db": "queue.db",
+  "posts": [
+    {
+      "post_id": "autodj-w1-ba-tt",
+      "platform": "tiktok",
+      "hook_used": "Raw demo in. Club flip out — stems, build-up, and drop.",
+      "video_angle": "before_after",
+      "status": "queued",
+      "scheduled_for": "2026-12-21T18:03:00Z",
+      "title": "Raw demo in. Club flip out — stems, build-up, and drop.",
+      "caption": "A practical breakdown of club flips and stem separation for a bedroom producer, using Auto DJ by Rich Rico as the example. 3 free watermarked flips a day. Repo link in bio.\n\n#AutoDJ #EDM #MusicProducer #Remix #BedroomProducer",
+      "hashtags": [
+        "#AutoDJ",
+        "#EDM",
+        "#MusicProducer",
+        "#Remix",
+        "#BedroomProducer"
+      ],
+      "cta": "3 free watermarked flips a day. Repo link in bio.",
+      "media_url": "",
+      "keywords": [
+        "club flips",
+        "stem separation",
+        "AI remix",
+        "EDM"
+      ],
+      "trial_graduation": "",
+      "trial_mode": "",
+      "trial_fallback": false,
+      "thread": [],
+      "metadata": {
+        "first_2s_hook": {
+          "visual": "Native 9:16. Hard cut at 0.0s with large on-screen hook text in the upper-middle safe zone; the voice starts on the same beat.",
+          "overlay": "Raw demo in. Club flip out — stems, build-up, and drop.",
+          "spoken": "Raw demo in. Club flip out — stems, build-up, and drop."
+        },
+        "on_screen_text": [
+          "Raw demo in. Club flip out — stems, build-up, and drop.",
+          "3 free watermarked flips a day. Repo link in bio."
+        ],
+        "comment_prompt": "Which part would save you the most time first: the setup, the run, or the result?",
+        "campaign": "auto-dj-week-1",
+        "wave": 1,
+        "media_status": "awaiting_render",
+        "angle_name": "Before/After Proof"
+      },
+      "cooldown_minutes": 0,
+      "remote_id": "",
+      "error": "",
+      "created_at": "2026-12-20T01:57:33Z",
+      "updated_at": "2026-12-20T01:57:33Z",
+      "published_at": "",
+      "metrics": {
+        "views": 0,
+        "skip_rate": 0.0,
+        "avg_watch_time": 0.0,
+        "shares": 0,
+        "clicks": 0
+      }
+    },
+    {
+      "post_id": "autodj-w1-ba-yt",
+      "platform": "youtube_shorts",
+      "hook_used": "Raw demo in. Club flip out — stems, build-up, and drop.",
+      "video_angle": "before_after",
+      "status": "queued",
+      "scheduled_for": "2026-12-21T18:26:00Z",
+      "title": "Raw demo in. Club flip out — stems, build-up, and drop.",
+      "caption": "A practical breakdown of club flips and stem separation for a bedroom producer, using Auto DJ by Rich Rico as the example.\n\n3 free watermarked flips a day. Repo link in the description.\n\n#AutoDJ #EDM #Shorts",
+      "hashtags": [
+        "#AutoDJ",
+        "#EDM",
+        "#Shorts"
+      ],
+      "cta": "3 free watermarked flips a day. Repo link in the description.",
+      "media_url": "",
+      "keywords": [
+        "club flips",
+        "stem separation",
+        "AI remix"
+      ],
+      "trial_graduation": "",
+      "trial_mode": "",
+      "trial_fallback": false,
+      "thread": [],
+      "metadata": {
+        "first_2s_hook": {
+          "visual": "Native 9:16. Start on the payoff visual with the hook text on screen. No channel intro, no title card.",
+          "overlay": "Raw demo in. Club flip out — stems, build-up, and drop.",
+          "spoken": "Raw demo in. Club flip out — stems, build-up, and drop."
+        },
+        "on_screen_text": [
+          "Raw demo in. Club flip out — stems, build-up, and drop.",
+          "3 free watermarked flips a day. Repo link in the description."
+        ],
+        "link": "",
+        "campaign": "auto-dj-week-1",
+        "wave": 1,
+        "media_status": "awaiting_render",
+        "angle_name": "Before/After Proof"
+      },
+      "cooldown_minutes": 0,
+      "remote_id": "",
+      "error": "",
+      "created_at": "2026-12-20T01:57:33Z",
+      "updated_at": "2026-12-20T01:57:33Z",
+      "published_at": "",
+      "metrics": {
+        "views": 0,
+        "skip_rate": 0.0,
+        "avg_watch_time": 0.0,
+        "shares": 0,
+        "clicks": 0
+      }
+    },
+    {
+      "post_id": "autodj-w1-ba-ig",
+      "platform": "instagram",
+      "hook_used": "Raw demo in. Club flip out — stems, build-up, and drop.",
+      "video_angle": "before_after",
+      "status": "queued",
+      "scheduled_for": "2026-12-21T18:45:00Z",
+      "title": "",
+      "caption": "Raw demo in. Club flip out — stems, build-up, and drop.\n\nA practical breakdown of club flips and stem separation for a bedroom producer, using Auto DJ by Rich Rico as the example.\n\n3 free watermarked flips a day. Open-source repo link in bio.\n\n#AutoDJ #EDMProducer #Remix #MusicProducer #OpenSource",
+      "hashtags": [
+        "#AutoDJ",
+        "#EDMProducer",
+        "#Remix",
+        "#MusicProducer",
+        "#OpenSource"
+      ],
+      "cta": "3 free watermarked flips a day. Open-source repo link in bio.",
+      "media_url": "",
+      "keywords": [
+        "club flips",
+        "stem separation",
+        "AI remix",
+        "EDM"
+      ],
+      "trial_graduation": "MANUAL",
+      "trial_mode": "",
+      "trial_fallback": true,
+      "thread": [],
+      "metadata": {
+        "first_2s_hook": {
+          "visual": "First frame is motion, not a logo. The payoff visual lands at 0.0s and the bold overlay text matches the spoken line word for word.",
+          "overlay": "Raw demo in. Club flip out — stems, build-up, and drop.",
+          "spoken": "Raw demo in. Club flip out — stems, build-up, and drop."
+        },
+        "trial_mode_at_draft": "trial",
+        "followers_count_at_draft": null,
+        "campaign": "auto-dj-week-1",
+        "wave": 1,
+        "media_status": "awaiting_render",
+        "angle_name": "Before/After Proof"
+      },
+      "cooldown_minutes": 0,
+      "remote_id": "",
+      "error": "",
+      "created_at": "2026-12-20T01:57:33Z",
+      "updated_at": "2026-12-20T01:57:33Z",
+      "published_at": "",
+      "metrics": {
+        "views": 0,
+        "skip_rate": 0.0,
+        "avg_watch_time": 0.0,
+        "shares": 0,
+        "clicks": 0
+      }
+    },
+    {
+      "post_id": "autodj-w1-ba-x",
+      "platform": "x",
+      "hook_used": "Raw demo in. Club flip out — stems, build-up, and drop.",
+      "video_angle": "before_after",
+      "status": "queued",
+      "scheduled_for": "2026-12-21T19:10:00Z",
+      "title": "",
+      "caption": "Raw demo in. Club flip out — stems, build-up, and drop.",
+      "hashtags": [],
+      "cta": "3 free watermarked flips a day. Open-source repo link is on the profile.",
+      "media_url": "",
+      "keywords": [
+        "club flips",
+        "stem separation",
+        "AI remix"
+      ],
+      "trial_graduation": "",
+      "trial_mode": "",
+      "trial_fallback": false,
+      "thread": [
+        "Raw demo in. Club flip out — stems, build-up, and drop.",
+        "The old way: more manual work around club flips. It feels productive, but it hides the real cost: slower results and no proof that any of it works.",
+        "The shift: Auto DJ by Rich Rico turns club flips into one repeatable process. Same input, same flow, inspectable output.",
+        "The before/after proof in three checks: 1. The raw input 2. The product doing the work 3. An output you can verify yourself",
+        "Proof check: skip any highlight reel that hides the before state. Ask for the raw run and the after result. That is the standard a bedroom producer should accept.",
+        "3 free watermarked flips a day. Open-source repo link is on the profile."
+      ],
+      "metadata": {
+        "first_2s_hook": {
+          "visual": "Post 1 only. It must make sense alone and earn the tap into post 2. No link in post 1.",
+          "overlay": "Raw demo in. Club flip out — stems, build-up, and drop.",
+          "spoken": "Raw demo in. Club flip out — stems, build-up, and drop."
+        },
+        "hashtags_dropped": [],
+        "link": "",
+        "campaign": "auto-dj-week-1",
+        "wave": 1,
+        "media_status": "awaiting_render",
+        "angle_name": "Before/After Proof"
+      },
+      "cooldown_minutes": 0,
+      "remote_id": "",
+      "error": "",
+      "created_at": "2026-12-20T01:57:33Z",
+      "updated_at": "2026-12-20T01:57:33Z",
+      "published_at": "",
+      "metrics": {
+        "views": 0,
+        "skip_rate": 0.0,
+        "avg_watch_time": 0.0,
+        "shares": 0,
+        "clicks": 0
+      }
+    },
+    {
+      "post_id": "autodj-w1-ct-x",
+      "platform": "x",
+      "hook_used": "Stop chopping stems. Drop any track in. Get a club flip.",
+      "video_angle": "contrarian",
+      "status": "queued",
+      "scheduled_for": "2026-12-23T18:04:00Z",
+      "title": "",
+      "caption": "Stop chopping stems. Drop any track in. Get a club flip.",
+      "hashtags": [],
+      "cta": "3 free watermarked flips a day. Open-source repo link is on the profile.",
+      "media_url": "",
+      "keywords": [
+        "club flips",
+        "stem separation",
+        "AI remix"
+      ],
+      "trial_graduation": "",
+      "trial_mode": "",
+      "trial_fallback": false,
+      "thread": [
+        "Stop chopping stems. Drop any track in. Get a club flip.",
+        "The old way: more manual work around club flips. It feels productive, but it hides the real cost: slower results and no proof that any of it works.",
+        "The shift: Auto DJ by Rich Rico turns club flips into one repeatable process. Same input, same flow, inspectable output.",
+        "The contrarian take in three checks: 1. The raw input 2. The product doing the work 3. An output you can verify yourself",
+        "Proof check: skip any highlight reel that hides the before state. Ask for the raw run and the after result. That is the standard a bedroom producer should accept.",
+        "3 free watermarked flips a day. Open-source repo link is on the profile."
+      ],
+      "metadata": {
+        "first_2s_hook": {
+          "visual": "Post 1 only. It must make sense alone and earn the tap into post 2. No link in post 1.",
+          "overlay": "Stop chopping stems. Drop any track in. Get a club flip.",
+          "spoken": "Stop chopping stems. Drop any track in. Get a club flip."
+        },
+        "hashtags_dropped": [],
+        "link": "",
+        "campaign": "auto-dj-week-1",
+        "wave": 2,
+        "media_status": "awaiting_render",
+        "angle_name": "Contrarian Teardown"
+      },
+      "cooldown_minutes": 2814,
+      "remote_id": "",
+      "error": "",
+      "created_at": "2026-12-20T01:57:33Z",
+      "updated_at": "2026-12-20T01:57:33Z",
+      "published_at": "",
+      "metrics": {
+        "views": 0,
+        "skip_rate": 0.0,
+        "avg_watch_time": 0.0,
+        "shares": 0,
+        "clicks": 0
+      }
+    },
+    {
+      "post_id": "autodj-w1-ct-ig",
+      "platform": "instagram",
+      "hook_used": "Stop chopping stems. Drop any track in. Get a club flip.",
+      "video_angle": "contrarian",
+      "status": "queued",
+      "scheduled_for": "2026-12-23T18:29:00Z",
+      "title": "",
+      "caption": "Stop chopping stems. Drop any track in. Get a club flip.\n\nA practical breakdown of club flips and stem separation for a bedroom producer, using Auto DJ by Rich Rico as the example.\n\n3 free watermarked flips a day. Open-source repo link in bio.\n\n#AutoDJ #EDMProducer #Remix #MusicProducer #OpenSource",
+      "hashtags": [
+        "#AutoDJ",
+        "#EDMProducer",
+        "#Remix",
+        "#MusicProducer",
+        "#OpenSource"
+      ],
+      "cta": "3 free watermarked flips a day. Open-source repo link in bio.",
+      "media_url": "",
+      "keywords": [
+        "club flips",
+        "stem separation",
+        "AI remix",
+        "EDM"
+      ],
+      "trial_graduation": "MANUAL",
+      "trial_mode": "",
+      "trial_fallback": true,
+      "thread": [],
+      "metadata": {
+        "first_2s_hook": {
+          "visual": "First frame is motion, not a logo. The payoff visual lands at 0.0s and the bold overlay text matches the spoken line word for word.",
+          "overlay": "Stop chopping stems. Drop any track in. Get a club flip.",
+          "spoken": "Stop chopping stems. Drop any track in. Get a club flip."
+        },
+        "trial_mode_at_draft": "trial",
+        "followers_count_at_draft": null,
+        "campaign": "auto-dj-week-1",
+        "wave": 2,
+        "media_status": "awaiting_render",
+        "angle_name": "Contrarian Teardown"
+      },
+      "cooldown_minutes": 2864,
+      "remote_id": "",
+      "error": "",
+      "created_at": "2026-12-20T01:57:33Z",
+      "updated_at": "2026-12-20T01:57:33Z",
+      "published_at": "",
+      "metrics": {
+        "views": 0,
+        "skip_rate": 0.0,
+        "avg_watch_time": 0.0,
+        "shares": 0,
+        "clicks": 0
+      }
+    },
+    {
+      "post_id": "autodj-w1-ct-yt",
+      "platform": "youtube_shorts",
+      "hook_used": "Stop chopping stems. Drop any track in. Get a club flip.",
+      "video_angle": "contrarian",
+      "status": "queued",
+      "scheduled_for": "2026-12-23T18:46:00Z",
+      "title": "Stop chopping stems. Drop any track in. Get a club flip.",
+      "caption": "A practical breakdown of club flips and stem separation for a bedroom producer, using Auto DJ by Rich Rico as the example.\n\n3 free watermarked flips a day. Repo link in the description.\n\n#AutoDJ #EDM #Shorts",
+      "hashtags": [
+        "#AutoDJ",
+        "#EDM",
+        "#Shorts"
+      ],
+      "cta": "3 free watermarked flips a day. Repo link in the description.",
+      "media_url": "",
+      "keywords": [
+        "club flips",
+        "stem separation",
+        "AI remix"
+      ],
+      "trial_graduation": "",
+      "trial_mode": "",
+      "trial_fallback": false,
+      "thread": [],
+      "metadata": {
+        "first_2s_hook": {
+          "visual": "Native 9:16. Start on the payoff visual with the hook text on screen. No channel intro, no title card.",
+          "overlay": "Stop chopping stems. Drop any track in. Get a club flip.",
+          "spoken": "Stop chopping stems. Drop any track in. Get a club flip."
+        },
+        "on_screen_text": [
+          "Stop chopping stems. Drop any track in. Get a club flip.",
+          "3 free watermarked flips a day. Repo link in the description."
+        ],
+        "link": "",
+        "campaign": "auto-dj-week-1",
+        "wave": 2,
+        "media_status": "awaiting_render",
+        "angle_name": "Contrarian Teardown"
+      },
+      "cooldown_minutes": 2900,
+      "remote_id": "",
+      "error": "",
+      "created_at": "2026-12-20T01:57:33Z",
+      "updated_at": "2026-12-20T01:57:33Z",
+      "published_at": "",
+      "metrics": {
+        "views": 0,
+        "skip_rate": 0.0,
+        "avg_watch_time": 0.0,
+        "shares": 0,
+        "clicks": 0
+      }
+    },
+    {
+      "post_id": "autodj-w1-ct-tt",
+      "platform": "tiktok",
+      "hook_used": "Stop chopping stems. Drop any track in. Get a club flip.",
+      "video_angle": "contrarian",
+      "status": "queued",
+      "scheduled_for": "2026-12-23T19:06:00Z",
+      "title": "Stop chopping stems. Drop any track in. Get a club flip.",
+      "caption": "A practical breakdown of club flips and stem separation for a bedroom producer, using Auto DJ by Rich Rico as the example. 3 free watermarked flips a day. Repo link in bio.\n\n#AutoDJ #EDM #MusicProducer #Remix #BedroomProducer",
+      "hashtags": [
+        "#AutoDJ",
+        "#EDM",
+        "#MusicProducer",
+        "#Remix",
+        "#BedroomProducer"
+      ],
+      "cta": "3 free watermarked flips a day. Repo link in bio.",
+      "media_url": "",
+      "keywords": [
+        "club flips",
+        "stem separation",
+        "AI remix",
+        "EDM"
+      ],
+      "trial_graduation": "",
+      "trial_mode": "",
+      "trial_fallback": false,
+      "thread": [],
+      "metadata": {
+        "first_2s_hook": {
+          "visual": "Native 9:16. Hard cut at 0.0s with large on-screen hook text in the upper-middle safe zone; the voice starts on the same beat.",
+          "overlay": "Stop chopping stems. Drop any track in. Get a club flip.",
+          "spoken": "Stop chopping stems. Drop any track in. Get a club flip."
+        },
+        "on_screen_text": [
+          "Stop chopping stems. Drop any track in. Get a club flip.",
+          "3 free watermarked flips a day. Repo link in bio."
+        ],
+        "comment_prompt": "Which part would save you the most time first: the setup, the run, or the result?",
+        "campaign": "auto-dj-week-1",
+        "wave": 2,
+        "media_status": "awaiting_render",
+        "angle_name": "Contrarian Teardown"
+      },
+      "cooldown_minutes": 2943,
+      "remote_id": "",
+      "error": "",
+      "created_at": "2026-12-20T01:57:33Z",
+      "updated_at": "2026-12-20T01:57:33Z",
+      "published_at": "",
+      "metrics": {
+        "views": 0,
+        "skip_rate": 0.0,
+        "avg_watch_time": 0.0,
+        "shares": 0,
+        "clicks": 0
+      }
+    },
+    {
+      "post_id": "autodj-w1-pov-yt",
+      "platform": "youtube_shorts",
+      "hook_used": "POV: your unfinished demo just came back a club flip.",
+      "video_angle": "pov",
+      "status": "queued",
+      "scheduled_for": "2026-12-26T18:04:00Z",
+      "title": "POV: your unfinished demo just came back a club flip.",
+      "caption": "A practical breakdown of club flips and stem separation for a bedroom producer, using Auto DJ by Rich Rico as the example.\n\n3 free watermarked flips a day. Repo link in the description.\n\n#AutoDJ #EDM #Shorts",
+      "hashtags": [
+        "#AutoDJ",
+        "#EDM",
+        "#Shorts"
+      ],
+      "cta": "3 free watermarked flips a day. Repo link in the description.",
+      "media_url": "",
+      "keywords": [
+        "club flips",
+        "stem separation",
+        "AI remix"
+      ],
+      "trial_graduation": "",
+      "trial_mode": "",
+      "trial_fallback": false,
+      "thread": [],
+      "metadata": {
+        "first_2s_hook": {
+          "visual": "Native 9:16. Start on the payoff visual with the hook text on screen. No channel intro, no title card.",
+          "overlay": "POV: your unfinished demo just came back a club flip.",
+          "spoken": "POV: your unfinished demo just came back a club flip."
+        },
+        "on_screen_text": [
+          "POV: your unfinished demo just came back a club flip.",
+          "3 free watermarked flips a day. Repo link in the description."
+        ],
+        "link": "",
+        "campaign": "auto-dj-week-1",
+        "wave": 3,
+        "media_status": "awaiting_render",
+        "angle_name": "POV Relatable Pain"
+      },
+      "cooldown_minutes": 4278,
+      "remote_id": "",
+      "error": "",
+      "created_at": "2026-12-20T01:57:33Z",
+      "updated_at": "2026-12-20T01:57:33Z",
+      "published_at": "",
+      "metrics": {
+        "views": 0,
+        "skip_rate": 0.0,
+        "avg_watch_time": 0.0,
+        "shares": 0,
+        "clicks": 0
+      }
+    },
+    {
+      "post_id": "autodj-w1-pov-x",
+      "platform": "x",
+      "hook_used": "POV: your unfinished demo just came back a club flip.",
+      "video_angle": "pov",
+      "status": "queued",
+      "scheduled_for": "2026-12-26T18:27:00Z",
+      "title": "",
+      "caption": "POV: your unfinished demo just came back a club flip.",
+      "hashtags": [],
+      "cta": "3 free watermarked flips a day. Open-source repo link is on the profile.",
+      "media_url": "",
+      "keywords": [
+        "club flips",
+        "stem separation",
+        "AI remix"
+      ],
+      "trial_graduation": "",
+      "trial_mode": "",
+      "trial_fallback": false,
+      "thread": [
+        "POV: your unfinished demo just came back a club flip.",
+        "The old way: more manual work around club flips. It feels productive, but it hides the real cost: slower results and no proof that any of it works.",
+        "The shift: Auto DJ by Rich Rico turns club flips into one repeatable process. Same input, same flow, inspectable output.",
+        "The POV in three checks: 1. The raw input 2. The product doing the work 3. An output you can verify yourself",
+        "Proof check: skip any highlight reel that hides the before state. Ask for the raw run and the after result. That is the standard a bedroom producer should accept.",
+        "3 free watermarked flips a day. Open-source repo link is on the profile."
+      ],
+      "metadata": {
+        "first_2s_hook": {
+          "visual": "Post 1 only. It must make sense alone and earn the tap into post 2. No link in post 1.",
+          "overlay": "POV: your unfinished demo just came back a club flip.",
+          "spoken": "POV: your unfinished demo just came back a club flip."
+        },
+        "hashtags_dropped": [],
+        "link": "",
+        "campaign": "auto-dj-week-1",
+        "wave": 3,
+        "media_status": "awaiting_render",
+        "angle_name": "POV Relatable Pain"
+      },
+      "cooldown_minutes": 4343,
+      "remote_id": "",
+      "error": "",
+      "created_at": "2026-12-20T01:57:33Z",
+      "updated_at": "2026-12-20T01:57:33Z",
+      "published_at": "",
+      "metrics": {
+        "views": 0,
+        "skip_rate": 0.0,
+        "avg_watch_time": 0.0,
+        "shares": 0,
+        "clicks": 0
+      }
+    },
+    {
+      "post_id": "autodj-w1-pov-tt",
+      "platform": "tiktok",
+      "hook_used": "POV: your unfinished demo just came back a club flip.",
+      "video_angle": "pov",
+      "status": "queued",
+      "scheduled_for": "2026-12-26T18:46:00Z",
+      "title": "POV: your unfinished demo just came back a club flip.",
+      "caption": "A practical breakdown of club flips and stem separation for a bedroom producer, using Auto DJ by Rich Rico as the example. 3 free watermarked flips a day. Repo link in bio.\n\n#AutoDJ #EDM #MusicProducer #Remix #BedroomProducer",
+      "hashtags": [
+        "#AutoDJ",
+        "#EDM",
+        "#MusicProducer",
+        "#Remix",
+        "#BedroomProducer"
+      ],
+      "cta": "3 free watermarked flips a day. Repo link in bio.",
+      "media_url": "",
+      "keywords": [
+        "club flips",
+        "stem separation",
+        "AI remix",
+        "EDM"
+      ],
+      "trial_graduation": "",
+      "trial_mode": "",
+      "trial_fallback": false,
+      "thread": [],
+      "metadata": {
+        "first_2s_hook": {
+          "visual": "Native 9:16. Hard cut at 0.0s with large on-screen hook text in the upper-middle safe zone; the voice starts on the same beat.",
+          "overlay": "POV: your unfinished demo just came back a club flip.",
+          "spoken": "POV: your unfinished demo just came back a club flip."
+        },
+        "on_screen_text": [
+          "POV: your unfinished demo just came back a club flip.",
+          "3 free watermarked flips a day. Repo link in bio."
+        ],
+        "comment_prompt": "Which part would save you the most time first: the setup, the run, or the result?",
+        "campaign": "auto-dj-week-1",
+        "wave": 3,
+        "media_status": "awaiting_render",
+        "angle_name": "POV Relatable Pain"
+      },
+      "cooldown_minutes": 4300,
+      "remote_id": "",
+      "error": "",
+      "created_at": "2026-12-20T01:57:33Z",
+      "updated_at": "2026-12-20T01:57:33Z",
+      "published_at": "",
+      "metrics": {
+        "views": 0,
+        "skip_rate": 0.0,
+        "avg_watch_time": 0.0,
+        "shares": 0,
+        "clicks": 0
+      }
+    },
+    {
+      "post_id": "autodj-w1-pov-ig",
+      "platform": "instagram",
+      "hook_used": "POV: your unfinished demo just came back a club flip.",
+      "video_angle": "pov",
+      "status": "queued",
+      "scheduled_for": "2026-12-26T19:11:00Z",
+      "title": "",
+      "caption": "POV: your unfinished demo just came back a club flip.\n\nA practical breakdown of club flips and stem separation for a bedroom producer, using Auto DJ by Rich Rico as the example.\n\n3 free watermarked flips a day. Open-source repo link in bio.\n\n#AutoDJ #EDMProducer #Remix #MusicProducer #OpenSource",
+      "hashtags": [
+        "#AutoDJ",
+        "#EDMProducer",
+        "#Remix",
+        "#MusicProducer",
+        "#OpenSource"
+      ],
+      "cta": "3 free watermarked flips a day. Open-source repo link in bio.",
+      "media_url": "",
+      "keywords": [
+        "club flips",
+        "stem separation",
+        "AI remix",
+        "EDM"
+      ],
+      "trial_graduation": "MANUAL",
+      "trial_mode": "",
+      "trial_fallback": true,
+      "thread": [],
+      "metadata": {
+        "first_2s_hook": {
+          "visual": "First frame is motion, not a logo. The payoff visual lands at 0.0s and the bold overlay text matches the spoken line word for word.",
+          "overlay": "POV: your unfinished demo just came back a club flip.",
+          "spoken": "POV: your unfinished demo just came back a club flip."
+        },
+        "trial_mode_at_draft": "trial",
+        "followers_count_at_draft": null,
+        "campaign": "auto-dj-week-1",
+        "wave": 3,
+        "media_status": "awaiting_render",
+        "angle_name": "POV Relatable Pain"
+      },
+      "cooldown_minutes": 4362,
+      "remote_id": "",
+      "error": "",
+      "created_at": "2026-12-20T01:57:33Z",
+      "updated_at": "2026-12-20T01:57:33Z",
+      "published_at": "",
+      "metrics": {
+        "views": 0,
+        "skip_rate": 0.0,
+        "avg_watch_time": 0.0,
+        "shares": 0,
+        "clicks": 0
+      }
+    }
+  ]
+}
